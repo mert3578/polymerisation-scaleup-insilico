@@ -1,0 +1,4 @@
+Dataset,N,Definition
+Validated inputs,111,All rows with complete synthesis inputs
+AllMaterials_5Output,109,Complete cases for five continuous outputs; Tm excluded
+Crystalline_6Output,102,Experimentally crystalline complete cases for all six outputs including Tm
