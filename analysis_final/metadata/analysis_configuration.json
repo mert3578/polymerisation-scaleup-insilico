@@ -1,0 +1,195 @@
+{
+  "seed": 100,
+  "outer_splits_requested": 5,
+  "outer_repeats": 3,
+  "inner_splits_requested": 3,
+  "bootstrap_iterations": 1000,
+  "features": [
+    "T_K",
+    "p (bar)",
+    "H_M",
+    "T_K_x_p_bar",
+    "H_M_per_T_K",
+    "log1p_H_M",
+    "H_M_per_p_bar",
+    "T_K_sq",
+    "p_bar_sq",
+    "H_M_sq"
+  ],
+  "mesoscale_label": "meso",
+  "tasks": {
+    "Combined__AllMaterials_5Output": [
+      "Activity (kg mol-1 h-1)",
+      "GPC Mw (kDa)",
+      "GPC \u00d0",
+      "GPCIR Incorporation (wt%)",
+      "DSC \u03b1 (%)"
+    ],
+    "Combined__Crystalline_6Output": [
+      "Activity (kg mol-1 h-1)",
+      "GPC Mw (kDa)",
+      "GPC \u00d0",
+      "GPCIR Incorporation (wt%)",
+      "DSC Tm (\u00b0C)",
+      "DSC \u03b1 (%)"
+    ],
+    "MesoscaleOnly__AllMaterials_5Output": [
+      "Activity (kg mol-1 h-1)",
+      "GPC Mw (kDa)",
+      "GPC \u00d0",
+      "GPCIR Incorporation (wt%)",
+      "DSC \u03b1 (%)"
+    ],
+    "MesoscaleOnly__Crystalline_6Output": [
+      "Activity (kg mol-1 h-1)",
+      "GPC Mw (kDa)",
+      "GPC \u00d0",
+      "GPCIR Incorporation (wt%)",
+      "DSC Tm (\u00b0C)",
+      "DSC \u03b1 (%)"
+    ]
+  },
+  "classical_models": [
+    "MultiOutputRidge",
+    "PLSRegression",
+    "RandomForestMultiOutput",
+    "ExtraTreesMultiOutput",
+    "CatBoostMultiOutput"
+  ],
+  "model_switches": {
+    "MultiOutputRidge": true,
+    "PLSRegression": true,
+    "RandomForestMultiOutput": true,
+    "ExtraTreesMultiOutput": true,
+    "CatBoostMultiOutput": true,
+    "DualPathNN": true
+  },
+  "software_versions": {
+    "Python": "3.14.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "scikit-learn": "1.10.0",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "catboost": "1.2.10"
+  },
+  "cv_n_jobs": -1,
+  "catboost_thread_count": 4,
+  "cv_backend": "loky",
+  "catboost_cv_n_jobs": 1,
+  "forest_thread_count": 1,
+  "cv_inner_max_threads": 1,
+  "run_eda": true,
+  "run_crystallinity_classifier": true,
+  "run_crystallinity_diagnostics": true,
+  "crystallinity_calibration_bins": 8,
+  "crystallinity_diagnostics_source": "fresh classifier OOF predictions",
+  "run_regression": true,
+  "run_mesoscale_only_regression": true,
+  "run_transfer_learning_curves": true,
+  "run_model_interpretation": true,
+  "ablation_model": "CatBoostMultiOutput",
+  "hyperparameter_grids": {
+    "MultiOutputRidge": {
+      "model__regressor__alpha": [
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "PLSRegression": {
+      "model__regressor__n_components": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "RandomForestMultiOutput": {
+      "model__regressor__n_estimators": [
+        250
+      ],
+      "model__regressor__max_depth": [
+        null,
+        3,
+        6
+      ],
+      "model__regressor__min_samples_leaf": [
+        1,
+        2,
+        4
+      ],
+      "model__regressor__max_features": [
+        1.0,
+        "sqrt"
+      ]
+    },
+    "ExtraTreesMultiOutput": {
+      "model__regressor__n_estimators": [
+        250
+      ],
+      "model__regressor__max_depth": [
+        null,
+        3,
+        6
+      ],
+      "model__regressor__min_samples_leaf": [
+        1,
+        2,
+        4
+      ],
+      "model__regressor__max_features": [
+        1.0,
+        "sqrt"
+      ]
+    },
+    "CatBoostMultiOutput": {
+      "model__regressor__depth": [
+        2,
+        4,
+        6
+      ],
+      "model__regressor__iterations": [
+        250,
+        500
+      ],
+      "model__regressor__learning_rate": [
+        0.03,
+        0.1
+      ]
+    }
+  },
+  "neural_network_included_for_combined_tasks": true,
+  "resume_completed_models": true,
+  "scale_transfer_evaluation": true,
+  "transfer_models": [
+    "MultiOutputRidge",
+    "PLSRegression",
+    "ExtraTreesMultiOutput",
+    "CatBoostMultiOutput"
+  ],
+  "transfer_outer_splits": 5,
+  "transfer_outer_repeats": 3,
+  "learning_curve_fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "feature_ablation": true,
+  "applicability_domain": "nearest-neighbour distance in standardised feature space versus mean target-wise absolute residual divided by the training-fold target SD",
+  "classifier_summary": "crystallinity repeated OOF predictions aggregated by RowID with ROC AUC, Brier, confusion-matrix and probability summary saved to CSV",
+  "scale_transfer_summary": "scale-transfer predictions aggregated by RowID with target-level and condition-level summaries saved to CSV",
+  "learning_curve_summary": "learning-curve runs summarised by training size and condition and saved to CSV",
+  "permutation_importance": "grouped permutation of temperature, pressure, comonomer, interaction/ratio and scale feature families on a held-out mesoscale fold",
+  "inner_selection_metric": "negative mean target-wise RMSE/SD",
+  "target_scaling": "StandardScaler fitted only on each training fold",
+  "tm_policy": "missing Tm retained as missing; six-output model restricted to crystalline domain",
+  "correlation_policy": "Pearson pairwise-complete within each scale and combined, with BH-FDR correction per scope"
+}
