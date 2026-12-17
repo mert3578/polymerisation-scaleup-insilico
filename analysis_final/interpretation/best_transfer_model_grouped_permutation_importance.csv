@@ -1,6 +1,0 @@
-Model,Feature_family,Columns,Permuted_columns,Importance_mean,Importance_SD,N_repeats,Baseline_dimensionless_score
-CatBoostMultiOutput,Interactions and ratios,T_K_x_p_bar; H_M_per_T_K; H_M_per_p_bar,T_K_x_p_bar; H_M_per_T_K; H_M_per_p_bar,0.26956930420859987,0.13616922005748552,30,-0.5706650592821501
-CatBoostMultiOutput,Pressure,p (bar); p_bar_sq,p (bar); p_bar_sq,0.1517088704400421,0.07505075364113863,30,-0.5706650592821501
-CatBoostMultiOutput,Comonomer concentration,H_M; H_M_sq; log1p_H_M,H_M; H_M_sq; log1p_H_M,0.14944597474975915,0.08443715630134994,30,-0.5706650592821501
-CatBoostMultiOutput,Temperature,T_K; T_K_sq,T_K; T_K_sq,0.1416500889673738,0.05585904660830939,30,-0.5706650592821501
-CatBoostMultiOutput,Scale regime,Scale,,,,0,-0.5706650592821501

@@ -1,2 +1,0 @@
-Task,Model,FeatureSet,Condition,Repeat,Fold,Training_N,Best_inner_score_neg_mean_NRMSE_SD,Best_params
-AllMaterials_5Output,ExtraTreesMultiOutput,Engineered,MesoscaleOnly,1,1,24,-0.717913829160547,"{""model__regressor__max_depth"": null, ""model__regressor__max_features"": ""sqrt"", ""model__regressor__min_samples_leaf"": 2, ""model__regressor__n_estimators"": 250}"

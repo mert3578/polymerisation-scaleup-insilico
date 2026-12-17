@@ -1,8 +1,0 @@
-{
-  "model": "CatBoostMultiOutput",
-  "best_params": {
-    "model__regressor__depth": 4,
-    "model__regressor__iterations": 250,
-    "model__regressor__learning_rate": 0.1
-  }
-}

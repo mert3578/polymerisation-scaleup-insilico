@@ -1,2 +1,0 @@
-Task,Model,FeatureSet,Condition,Repeat,Fold,Training_N,Best_inner_score_neg_mean_NRMSE_SD,Best_params
-AllMaterials_5Output,CatBoostMultiOutput,Engineered,MesoscaleOnly,2,1,24,-0.7435883867326819,"{""model__regressor__depth"": 2, ""model__regressor__iterations"": 250, ""model__regressor__learning_rate"": 0.03}"
