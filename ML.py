@@ -1,7 +1,6 @@
 """
 Multi-output modelling pipeline for copolymerisation data.
 
-
 Analysis tasks
 --------------
 1. Exploratory data analysis using the original experimental variables and a
@@ -24,6 +23,9 @@ flagged and should not be treated as validated extrapolations.
 from __future__ import annotations
 
 import json
+import sqlite3
+from contextlib import closing
+from io import StringIO
 import platform
 from importlib.metadata import version, PackageNotFoundError
 import os
@@ -80,7 +82,8 @@ warnings.filterwarnings("ignore")
 
 SEED = 100
 DATA_PATH = Path("CopolModelData.csv")
-OUTPUT_DIR = Path("analysis_final") 
+# Shared summary files contain the models enabled for the current run.
+OUTPUT_DIR = Path("analysis_final")
 
 OUTER_SPLITS = 5
 OUTER_REPEATS = 3
@@ -92,9 +95,7 @@ CATBOOST_CV_N_JOBS = 1  # Keep native CatBoost fits serial by default
 FOREST_THREAD_COUNT = 1  # Avoid nested parallelism inside CV workers
 CV_INNER_MAX_THREADS = 1  # Limit native BLAS/OpenMP threads in loky workers
 SHOW_PLOTS = False
-
-
-# Model switches.
+# Select the regression models to evaluate.
 RUN_RIDGE = True
 RUN_PLS = True
 RUN_RANDOM_FOREST = True
@@ -117,6 +118,7 @@ RUN_MESOSCALE_ONLY_REGRESSION = True
 # CatBoost uses native joint multi-output regression with scaled targets.
 # Parallelise within CatBoost, not across concurrent CV fits.
 CATBOOST_THREAD_COUNT = 4
+SAVE_TRANSFER_CHECKPOINTS = True  # Store completed fits in one SQLite database.
 RESUME_COMPLETED_MODELS = True  # False = refit enabled models and overwrite their outputs.
 # Existing checkpoints are trusted without manifest validation. Disable resume
 # when changing data, model settings or CV settings. Disabled outputs are retained.
@@ -128,14 +130,14 @@ MIN_COMPLETE_CASES = 12
 RUN_SCALE_TRANSFER = True
 TRANSFER_OUTER_SPLITS = 5
 TRANSFER_OUTER_REPEATS = 3
-# Retain v8's transfer-model selection, adding CatBoost. Disabled models
+# Select eligible models for paired scale-transfer evaluation. Disabled models
 # are automatically excluded; add RandomForestMultiOutput here if desired.
 TRANSFER_MODEL_CANDIDATES = ["MultiOutputRidge", "PLSRegression", "ExtraTreesMultiOutput", "CatBoostMultiOutput"]
-RUN_TRANSFER_LEARNING_CURVES = True
+RUN_TRANSFER_LEARNING_CURVES = True  # optional, expensive
 LEARNING_CURVE_FRACTIONS = [0.25, 0.50, 0.75, 1.00]
 LEARNING_CURVE_REPEATS = 5
 RUN_FEATURE_ABLATION = True  # optional raw-vs-engineered transfer comparison
-ABLATION_MODEL = "CatBoostMultiOutput"
+ABLATION_MODEL = "ExtraTreesMultiOutput"
 RUN_MODEL_INTERPRETATION = True  # optional held-out permutation importance
 PERMUTATION_REPEATS = 30
 
@@ -260,7 +262,7 @@ CLASSICAL_MODELS = {
 
 
 # A compact 12-candidate grid, matching the 12 configurations used for each
-# v8 tree ensemble. All tuning uses the original inner-CV scorer.
+# tree ensemble. All tuning uses the same inner-CV scorer.
 if RUN_CATBOOST:
     CLASSICAL_MODELS["CatBoostMultiOutput"] = {
         "regressor": CatBoostRegressor(
@@ -931,9 +933,9 @@ BOOTSTRAP_METRICS = ("RMSE", "MAE", "R2", "NRMSE_SD", "NMAE_IQR")
 
 
 def bootstrap_all_cis(yt: np.ndarray, yp: np.ndarray) -> Dict[str, Tuple[float, float]]:
-    """Calculate all five percentile CIs from the v7 resampling scheme.
+    """Calculate all five percentile CIs using observation-level bootstrap resampling.
 
-    Each observation-level resample uses the original seed, generator, size,
+    Each observation-level resample uses a fixed seed, generator, size,
     percentile definition, and finite-value handling. Chunked array operations
     avoid repeated Python/scikit-learn calls, while bounding peak memory usage.
     """
@@ -949,7 +951,7 @@ def bootstrap_all_cis(yt: np.ndarray, yp: np.ndarray) -> Dict[str, Tuple[float, 
     for first in range(0, N_BOOTSTRAP, chunk_size):
         batch = min(chunk_size, N_BOOTSTRAP - first)
         # Row-major order consumes the random generator in precisely the same
-        # sequence as v7's 1000 separate rng.integers(0, n, n) calls.
+        # sequence as separate draws of n observation indices.
         idx = rng.integers(0, n, size=(batch, n))
         t, p = yt[idx], yp[idx]
         err = p - t
@@ -979,7 +981,7 @@ def bootstrap_all_cis(yt: np.ndarray, yp: np.ndarray) -> Dict[str, Tuple[float, 
 
 
 def bootstrap_ci(yt: np.ndarray, yp: np.ndarray, metric: str) -> Tuple[float, float]:
-    """Backward-compatible single-metric entry point."""
+    """Return the interval for a single performance metric."""
     return bootstrap_all_cis(yt, yp)[metric]
 
 
@@ -1440,12 +1442,41 @@ def plot_transfer_comparison(metrics: pd.DataFrame, dirs: Dict[str, Path]) -> No
         save_figure(fig, dirs["figures"] / f"ScaleTransfer__{safe_name(task)}__{safe_name(model)}__{safe_name(fs)}__paired_NRMSE.png")
 
 
+class TransferCheckpointStore:
+    """Store complete fit results atomically in a single local SQLite file.
+
+    Each key identifies one held-out fold and training condition. CSV payloads
+    preserve the tabular output schema; a transaction commits all tables together.
+    The database is optional for publication because final CSV exports contain
+    the scientific results. Resume trusts the selected dataset and settings.
+    """
+
+    def __init__(self, directory: Path):
+        self.path = directory / "transfer_checkpoints.sqlite3"
+
+    def load(self, key):
+        if not RESUME_COMPLETED_MODELS or not self.path.exists():
+            return None
+        with closing(sqlite3.connect(self.path)) as db:
+            row = db.execute("SELECT payload FROM fits WHERE key = ?", (json.dumps(key),)).fetchone()
+        return [pd.read_csv(StringIO(csv)) for csv in json.loads(row[0])] if row else None
+
+    def save(self, key, *tables):
+        if not SAVE_TRANSFER_CHECKPOINTS:
+            return
+        payload = json.dumps([table.to_csv(index=False) for table in tables])
+        with closing(sqlite3.connect(self.path)) as db, db:
+            db.execute("CREATE TABLE IF NOT EXISTS fits (key TEXT PRIMARY KEY, payload TEXT NOT NULL)")
+            db.execute("INSERT OR REPLACE INTO fits VALUES (?, ?)", (json.dumps(key), payload))
+
+
 def run_scale_transfer(
     data: pd.DataFrame,
     mesoscale_label: str,
     engineered_features: Sequence[str],
     dirs: Dict[str, Path],
 ) -> Tuple[pd.DataFrame, pd.DataFrame]:
+    store = TransferCheckpointStore(dirs["transfer"])
     all_predictions, all_metrics, all_params = [], [], []
     feature_sets = transfer_feature_sets(engineered_features)
     if not RUN_FEATURE_ABLATION:
@@ -1480,24 +1511,19 @@ def run_scale_transfer(
                         "AugmentedWithSmallerScale": pd.concat([meso_train, smaller], ignore_index=True),
                     }
                     for condition, train in conditions.items():
-                        checkpoint = dirs["transfer"] / f"{task}__{model_name}__{fs_name}__r{repeat}_f{fold}__{condition}.csv"
+                        key = ["transfer", task, model_name, fs_name, repeat, fold, condition]
                         print(f"  {task} | {model_name} | {fs_name} | repeat {repeat}, fold {fold} | {condition}", flush=True)
-                        if RESUME_COMPLETED_MODELS and all(p.exists() for p in (
-                            checkpoint, checkpoint.with_name(checkpoint.stem + "__metrics.csv"),
-                            checkpoint.with_name(checkpoint.stem + "__params.csv")
-                        )):
-                            pred = pd.read_csv(checkpoint)
-                            met = pd.read_csv(checkpoint.with_name(checkpoint.stem + "__metrics.csv"))
-                            par = pd.read_csv(checkpoint.with_name(checkpoint.stem + "__params.csv"))
+                        saved = store.load(key)
+                        if saved is not None:
+                            pred, met, par = saved
                         else:
                             pred, met, par, _ = evaluate_transfer_condition(
                                 train, meso_test, features, targets, model_name, spec,
                                 repeat, fold, condition, fs_name
                             )
-                            pred.insert(0, "Task", task); met.insert(0, "Task", task); par.insert(0, "Task", task)
-                            atomic_to_csv(pred, checkpoint, index=False)
-                            atomic_to_csv(met, checkpoint.with_name(checkpoint.stem + "__metrics.csv"), index=False)
-                            atomic_to_csv(par, checkpoint.with_name(checkpoint.stem + "__params.csv"), index=False)
+                            for table in (pred, met, par):
+                                table.insert(0, "Task", task)
+                            store.save(key, pred, met, par)
                         if CATEGORY_COL not in pred.columns:
                             pred = pred.merge(meso_test[["RowID", CATEGORY_COL]], on="RowID", how="left")
                         all_predictions.append(pred); all_metrics.append(met); all_params.append(par)
@@ -1549,6 +1575,7 @@ def run_transfer_learning_curves(
         random_state=SEED,
     )
 
+    store = TransferCheckpointStore(dirs["transfer"])
     metric_rows = []
     diagnostic_rows = []
 
@@ -1574,13 +1601,11 @@ def run_transfer_learning_curves(
 
                 for condition, train in conditions.items():
                     print(f"  Learning curve | {model_name} | fold {fold} | N={n} | repeat {rep} | {condition}", flush=True)
-                    checkpoint_dir = dirs["transfer"] / "learning_curve_checkpoints"
-                    checkpoint_dir.mkdir(parents=True, exist_ok=True)
-                    checkpoint = checkpoint_dir / f"{model_name}__f{fold}__frac{frac}__r{rep}__{condition}.json"
-                    if RESUME_COMPLETED_MODELS and checkpoint.exists():
-                        saved = json.loads(checkpoint.read_text(encoding="utf-8"))
-                        metric_rows.append(saved["metric"])
-                        diagnostic_rows.extend(saved["diagnostics"])
+                    key = ["learning", model_name, fold, frac, rep, condition]
+                    saved = store.load(key)
+                    if saved is not None:
+                        metric_rows.extend(saved[0].to_dict("records"))
+                        diagnostic_rows.extend(saved[1].to_dict("records"))
                         print("    Loaded learning-curve checkpoint", flush=True)
                         continue
                     diagnostic_start = len(diagnostic_rows)
@@ -1644,10 +1669,8 @@ def run_transfer_learning_curves(
                             ),
                         })
 
-                    tmp = checkpoint.with_suffix(".json.tmp")
-                    tmp.write_text(json.dumps({"metric": metric_rows[-1],
-                                               "diagnostics": diagnostic_rows[diagnostic_start:]}), encoding="utf-8")
-                    tmp.replace(checkpoint)
+                    store.save(key, pd.DataFrame([metric_rows[-1]]),
+                               pd.DataFrame(diagnostic_rows[diagnostic_start:]))
 
     table = pd.DataFrame(metric_rows)
     diagnostics = pd.DataFrame(diagnostic_rows)
@@ -1879,7 +1902,7 @@ def plot_applicability_domain(predictions: pd.DataFrame, dirs: Dict[str, Path]) 
     required = {"Absolute_standardised_residual", "Nearest_training_distance"}
     if not required.issubset(predictions.columns):
         raise ValueError(
-            "Scale-transfer checkpoints pre-date residual normalisation. "
+            "Scale-transfer predictions lack residual normalisation. "
             "Use the new output directory or delete old transfer checkpoints and rerun."
         )
 
