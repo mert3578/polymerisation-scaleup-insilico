@@ -1,0 +1,1636 @@
+RowID,Task,Model,Repeat,Fold,Target,Actual,Predicted,Scale
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),7648.5775,7773.220482960003,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),826.0,689.1820000000052,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,3.4,4.168399999999999,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),11.1,9.073200000000002,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),41.0,18.08859319999989,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),4490.86564,4993.331497628001,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),1512.0,1503.687,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,4.0,4.072400000000001,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),4.9,3.398799999999995,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),42.0,43.31407172,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),6453.46176,6410.683464404002,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),290.0,422.2600000000066,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,3.4,3.628799999999999,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),14.7,12.371999999999996,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),17.0,20.16768616,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),8436.06504,7586.909061100003,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),1036.0,1104.6904000000018,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,5.0,5.146000000000001,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),5.0,4.998000000000006,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),20.0,38.29763796,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),6087.91234,4882.7571620399995,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),161.0,348.6135999999997,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,2.7,3.0411999999999986,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),46.5,35.10200000000003,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),0.0,6.550740879999992,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),3214.76642,6615.858286679999,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),320.0,849.1755999999999,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,7.8,4.745600000000004,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),5.3,5.141200000000014,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),39.0,46.20002676,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),6734.7678,6237.803612560001,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),2011.0,2053.3800000000006,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,5.6,5.755200000000002,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),0.0,0.011599999999974742,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),69.0,77.38400000000013,bench
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),2947.44653,5285.72978444,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),727.1,582.5597000000007,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,2.8,3.2627999999999995,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),35.1,27.523200000000053,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),0.0,6.680962077531959,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),4662.80052,5644.910322240001,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),3475.7,3290.581999999998,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,2.7,3.1195999999999997,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),0.0,0.9428000000000125,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),54.77065,52.28453383999999,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),3256.53912,3290.1477188799995,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),3023.45,2503.837999999998,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,3.1,4.3552,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),0.8,0.11879999999998425,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),63.58942,61.947320600000026,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),2031.23121,2901.374957259995,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),1305.4,1340.1748000000007,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,4.0,4.1232,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),7.1,6.407199999999997,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),37.09529,36.75374376000001,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),7514.28585,7090.651032463997,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),648.1,879.1475999999999,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,2.9,4.397600000000001,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),31.7,15.877200000000018,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),17.99962,20.83044415207997,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),5450.3994,6129.7917838640005,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),635.3,638.5566000000019,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,2.9,3.4259999999999997,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),31.3,33.86559999999997,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),18.90147,7.099020613640015,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),579.69903,1398.2408143199873,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),196.1,438.2576000000031,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,3.1,2.9663999999999953,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),36.5,28.68960000000008,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),0.0,0.16944840000006423,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),17824.48171,13274.688950600002,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),3231.95,3290.8709999999987,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,3.2,3.5439999999999996,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),0.2,0.05639999999997514,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),44.63276,57.00782484000001,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),13850.83445,12834.533989040014,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),219.1,1939.9250000000009,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,2.6,4.0588,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),24.6,3.343600000000002,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),7.67355,34.72077319999998,HTE
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),7160.254,9470.140345368,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),1378.1,2063.443599999999,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,7.8,4.776800000000003,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),5.4,2.432000000000002,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),45.87,47.970773475359984,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),5712.466,4775.124607367998,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),411.45,1041.671899999997,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,4.6,4.616799999999998,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),27.8,13.154799999999998,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),10.25788396,20.06051951069201,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),8225.55078,7305.322193040001,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),633.7,761.3078999999991,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,4.3,4.442399999999998,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),14.5,20.42840000000001,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),16.49225256,10.584492685275986,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),5906.313,4271.279170156001,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),165.4,557.9492000000021,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,3.0,3.5136,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),19.6,22.868400000000022,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),11.9,14.215208274543901,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),5695.582164,3898.5236393240043,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),183.1,531.6496999999981,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,2.9,3.5640000000000005,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),30.4,18.160800000000016,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),14.92,17.69654812177203,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,Activity (kg mol-1 h-1),8660.127416,7292.478392760004,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Mw (kDa),347.4,418.6840000000011,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPC Ð,3.0,3.6624000000000003,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,GPCIR Incorporation (wt%),27.4,28.12200000000004,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,1,DSC α (%),10.15,8.241205236951927,meso
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),4570.89886,4814.653668800001,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),2016.0,1961.8540000000012,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.3,3.5308000000000015,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.0,0.24720000000003672,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),47.0,48.094377360000024,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),6776.85226,6945.642776919997,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),1511.0,1379.0512,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,4.4,4.517600000000001,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),1.9,1.9976000000000216,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),33.0,43.90488244000001,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),4833.99938,3368.8876209720024,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),191.0,394.1130000000003,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.7,3.1648,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),23.5,23.43480000000002,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),24.0,16.09100231999998,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),3883.84958,2986.494046732004,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),210.0,357.34640000000036,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.0,3.0124000000000017,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),29.4,30.310000000000006,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),13.0,7.510597999999995,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),3837.11632,6654.5739076,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),123.0,147.72640000000138,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.2,3.2472000000000016,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),18.6,4.08480000000004,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),22.0,20.658758719999966,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),7437.4197,5895.17787584,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),2618.0,2373.6190000000006,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,5.0,4.991599999999998,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.0,0.06800000000004403,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),78.0,66.20336520000004,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),4359.76936,4601.750038320001,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),1491.0,1338.7320000000004,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,6.5,6.811200000000007,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.0,0.7420000000000382,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),83.0,71.82400000000001,bench
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),5783.25284,9107.204323728001,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),2965.0,2968.9572000000007,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,5.0,3.8956,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.0,0.19280000000002673,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),56.0,61.91205943216012,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),16028.73323,8754.37903711999,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),3657.0,2482.9082,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,4.2,5.423599999999999,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.0,0.5696000000000243,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),77.0,69.03662372000014,meso
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),1396.90205,1440.7475811600061,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),480.65,419.7654,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,2.8,2.9176000000000033,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),30.5,31.093999999999987,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),0.0,5.562090800000018,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),6948.10114,7296.752658999999,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),3752.3,3677.3579999999943,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.4,2.7387999999999995,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.0,0.3532000000000419,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),64.98703,62.55374116000001,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),3998.5067,3732.6320991600023,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),2281.0,1455.1278,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.6,4.1668,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),3.1,5.444400000000024,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),42.92143,38.29989596,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),3914.65109,6529.940704760001,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),638.7,587.9386000000011,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.0,3.128,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),28.9,30.41799999999998,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),0.0,7.562281628263911,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),1392.26236,4167.703026880005,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),2063.2,2237.7232000000013,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,4.3,4.6472000000000016,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.0,0.5796000000000436,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),46.6843,68.56801800000008,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),343.28913,2225.6767258799905,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),345.9,703.9231999999978,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,4.1,4.437599999999999,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),13.0,7.556399999999998,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),22.00669,33.49573356,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),6717.56492,8549.653246720003,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),2002.55,2812.0816000000023,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,4.3,3.95,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.0,0.460400000000023,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),40.28976,60.379737680000055,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),31415.18742,17084.05881396002,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),3220.0,3072.9530000000013,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.0,3.742,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),0.3,2.601600000000003,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),47.89898,46.55215431999999,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),2832.45525,5965.847508159999,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),1525.15,663.2504000000015,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,5.0,3.3683999999999994,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),5.2,25.273200000000003,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),28.88328,10.462656678719988,HTE
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),3642.575,5514.759466336,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),410.25,615.8500000000034,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,3.7,3.603999999999999,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),17.4,23.199200000000005,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),21.43,20.511351520560034,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),7287.5885,6660.880218852002,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),3549.35,2554.9963999999964,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,4.0,3.5836000000000006,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),1.2,2.0904000000000114,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),46.56,44.875294242719995,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),8426.946146,6622.937582388,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),846.9,906.7471999999995,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,5.4,3.515999999999999,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),17.5,20.67080000000002,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),23.76047782,23.154589446760003,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,Activity (kg mol-1 h-1),5752.745543,5482.589095064001,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Mw (kDa),1314.7,1440.8632000000002,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPC Ð,7.4,4.3728,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,GPCIR Incorporation (wt%),8.0,5.625200000000015,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,2,DSC α (%),27.11,37.58987459276,meso
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),8003.54582,6780.769240999997,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),661.0,619.0473999999981,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,4.2,3.4124000000000008,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),9.1,12.580799999999998,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),17.0,30.42201046703999,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),7741.53368,6563.733801999997,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),1273.0,1286.2147999999995,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,4.9,4.478000000000002,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),5.3,4.789200000000009,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),39.0,31.42708260000001,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),8025.85876,6536.283571272,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),777.0,663.1604000000002,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,5.6,4.410000000000001,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),4.9,5.288800000000021,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),39.0,30.986674128040015,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),5203.95582,6017.365470000001,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),176.0,163.5000000000016,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,3.6,3.1500000000000017,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),17.4,9.350000000000003,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),33.0,21.000000000000025,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),5668.47182,5348.26446252,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),3278.0,3194.9604000000054,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,3.8,3.8416,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.0,0.014400000000035718,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),67.0,65.05564232000006,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),7036.82088,5387.09030796,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),3095.0,3208.0044000000053,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,4.5,3.8596,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.0,0.014400000000035718,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),68.0,65.29564232000007,bench
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),1450.7846,3474.6282760800054,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),1791.0,1765.415399999999,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,5.3,5.436400000000001,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.0,0.0032000000000387274,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),78.0,62.54343607999996,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),3333.17156,6540.17019768,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),3954.0,3988.4783999999986,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,3.2,2.694000000000004,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.0,3.907985046680551e-14,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),67.0,66.38856080000002,meso
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),1360.97264,3190.118424079997,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),1818.75,1594.2497999999998,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,3.8,3.858,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),2.1,5.838799999999989,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),49.29717,40.97943736,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),5413.59907,9970.936185880015,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),4259.65,3756.9899999999916,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,2.3,2.9288000000000016,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.0,0.07920000000001615,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),65.89829,60.22603164000003,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),3361.66635,4737.506333227997,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),3106.45,2853.4248,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,2.9,3.4619999999999993,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.4,1.182800000000011,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),53.97495,46.14155854412001,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),9053.40913,15843.559670880004,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),4446.95,3625.646999999994,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,2.3,2.9271999999999996,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.0,0.11480000000000246,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),66.86833,63.749210600000055,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),2093.56072,3174.928442920002,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),650.05,569.8045999999995,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,3.0,3.3396,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),24.7,22.614399999999996,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),13.66195,8.579437560000045,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),16638.29137,13622.233628440015,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),3952.7,3386.224999999995,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,2.2,3.062800000000001,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.0,0.12000000000000455,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),60.17543,56.459018480000054,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),8947.826,5150.320726384001,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),2839.35,2205.1281999999997,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,3.3,3.9116,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),1.1,2.4320000000000004,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),49.87795,41.948098216279995,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),24764.0565,23557.023136759966,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),4219.15,3028.329999999995,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,2.7,3.0096000000000016,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),0.2,0.9571999999999825,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),41.67133,56.12858940000002,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),1643.86726,3403.516524031998,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),461.05,1409.1132,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,5.2,4.217199999999999,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),6.9,5.4616,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),29.63061,33.126006368439995,HTE
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),5101.993764,6693.8753829120005,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),1778.25,1197.8655999999994,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,4.4,4.6824,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),3.4,13.488000000000003,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),38.52354949,23.973171362959967,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),7772.3065,7553.932888192003,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),641.875,739.9863999999992,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,4.8,3.778,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),20.5,17.535200000000003,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),4.970750853,13.280724621760086,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),9518.415983,6226.670804608001,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),1585.35,1655.7676,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,6.0,3.7604,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),6.5,8.04840000000001,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),25.88,37.20693288844001,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),6481.248227,6832.574511883999,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),2236.0,2722.4310000000014,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,3.6,4.693599999999999,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),2.3,2.3467999999999947,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),34.9,41.77669122663999,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,Activity (kg mol-1 h-1),10253.96098,6627.835510687999,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Mw (kDa),335.2,501.136000000001,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPC Ð,3.3,3.2796000000000025,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,GPCIR Incorporation (wt%),33.2,25.08760000000003,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,3,DSC α (%),7.66,8.630876752960017,meso
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),6987.26772,7054.502808639998,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),1057.0,1140.8360000000002,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,5.0,4.696399999999997,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),2.9,3.5976000000000052,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),42.0,39.792,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),4508.88744,6755.399961111999,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),181.0,733.3731999999985,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.7,5.242400000000001,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),5.8,6.169600000000019,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),42.0,36.95988704824,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),6954.90666,4274.205261040004,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),145.0,149.81679999999847,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.2,3.3487999999999976,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),3.4,18.352000000000015,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),20.0,25.888557440000007,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),3337.83546,5714.698954844,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),153.0,599.7083999999999,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,4.1,5.99480000000001,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),11.0,6.214800000000002,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),36.0,36.69603268824,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),7228.5655,7230.351531599999,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),3193.0,2841.396,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,4.4,4.733999999999997,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),0.0,0.011199999999936594,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),65.0,72.51999999999984,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),4899.67504,4417.823131679999,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),1435.0,1789.1407999999997,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,6.6,5.653200000000002,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),0.0,0.11759999999993553,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),77.0,72.10316719999993,bench
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),3459.59114,3750.2524823999897,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),1442.0,2842.5111999999995,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,5.6,3.8816,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),0.0,0.14079999999995252,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),66.0,70.87173791999987,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),4038.039,18025.87331723999,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),2266.0,3540.339999999995,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,7.2,4.077599999999999,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),0.0,0.04439999999995692,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),79.0,72.83704903999987,meso
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),1774.91,3829.695395599989,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),3588.45,3184.291,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.2,3.277199999999997,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),0.2,0.4039999999999786,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),67.27281,65.64677455999994,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),1624.77071,3380.109770187999,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),977.85,633.9957999999986,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.3,3.6475999999999997,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),12.9,15.420799999999986,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),40.29577,23.520619239999974,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),4888.77824,5300.1768462400005,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),4189.05,3767.800599999999,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,2.6,3.2571999999999974,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),0.0,0.015999999999936065,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),63.02491,66.03692488000002,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),2735.81507,7171.780769564,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),2751.0,1439.9292,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.2,4.113599999999999,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),1.0,9.099999999999998,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),40.60276,26.80081883388,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),4430.62788,9403.124112756002,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),3075.8,1417.2324000000003,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,2.8,3.498399999999998,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),0.5,11.760399999999999,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),50.85826,26.47184979716001,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),6196.10733,4794.5373013200015,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),995.75,1110.3098,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.1,4.252399999999998,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),20.1,16.28039999999999,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),6.89686,18.18716788568,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),2562.6184,2699.269057815995,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),1462.05,562.1006000000009,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.6,3.7876000000000003,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),8.2,13.919599999999988,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),35.20474,24.747637359999977,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),7213.69652,9280.773726748002,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),2143.9,1174.7644000000003,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.6,4.334399999999998,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),4.2,11.7336,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),42.70812,23.802070911280012,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),1417.02035,1992.7107876959963,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),314.45,512.2244000000046,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.5,3.0331999999999972,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),23.4,24.381599999999963,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),0.0,12.815841839999962,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),2123.41227,5857.478624275998,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),654.4,833.7521999999997,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.6,4.277999999999998,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),8.5,10.912799999999999,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),33.32358,23.66424568864001,HTE
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),8746.303,7507.617062539995,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),2322.0,2229.3099999999986,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,4.2,5.828800000000008,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),3.6,4.0379999999999745,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),56.06,44.306925742760015,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),7367.39,8414.09014308,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),2261.5,1831.329800000001,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,4.0,4.513599999999998,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),2.7,7.3471999999999955,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),38.24914676,30.521596062000008,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),3923.180801,4346.3015181200035,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),155.3,410.2335999999973,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,2.8,3.3835999999999977,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),20.5,17.019999999999982,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),22.33,23.35845232000003,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,Activity (kg mol-1 h-1),4637.078,3899.7513896240002,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Mw (kDa),341.2,421.2664000000009,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPC Ð,3.8,2.945599999999997,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,GPCIR Incorporation (wt%),21.3,26.699600000000007,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,4,DSC α (%),11.93,11.327152783679967,meso
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),4391.24704,4611.718866427998,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),1497.0,1567.536,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.8,3.8756000000000004,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),3.1,4.362799999999974,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),44.0,42.67959999999998,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),4859.8091,4936.915331480001,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),1971.0,1872.9934000000005,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.5,3.626000000000001,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),0.0,0.9784000000000113,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),48.0,43.88120883999997,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),7014.3723,6185.774727919999,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),1674.0,1672.5995999999998,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,4.0,4.106,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),0.7,1.6216000000000115,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),48.0,38.3277996,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),5079.82428,5639.133149048,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),182.0,231.02639999999542,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.1,3.4591999999999983,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),15.3,16.699999999999978,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),22.0,24.613039999999977,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),5179.984,6559.205189007999,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),169.0,227.58560000000102,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,2.5,2.776800000000005,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),66.6,42.02959999999993,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),0.0,2.947522320000118,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),7066.93736,4763.003934239996,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),874.0,626.7105999999972,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,4.7,6.259999999999998,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),4.9,4.525199999999993,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),45.0,39.97277276,bench
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),3003.52851,3776.544798559993,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),3336.0,2636.786199999997,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.1,4.4456,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),0.0,0.22400000000001263,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),68.0,66.44855308,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),8546.97913,6577.184905692001,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),3897.0,3389.3196000000044,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,2.6,3.9504,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),0.0,0.0752000000000077,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),64.0,61.34211039999998,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),6481.37345,9166.225642639987,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),4061.0,4022.096600000006,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,2.9,3.1256000000000013,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),0.0,0.10080000000000844,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),79.0,67.57482859999998,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),12597.18302,16383.801607720037,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),2858.0,3722.3782,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,2.9,3.6388,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),0.0,0.24560000000001203,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),78.0,65.54561836000002,meso
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),1223.40346,2332.728215119987,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),587.1,487.8218000000022,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,2.7,3.074799999999999,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),29.2,26.988799999999973,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),6.96522,7.1160908400000125,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),4195.13414,2707.9399477079896,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),918.7,873.6093999999998,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.4,3.2407999999999975,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),20.2,20.341999999999956,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),16.77389,19.09737062899997,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),2604.93449,4364.877305495998,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),1665.4,1193.499,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,4.1,3.419599999999999,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),5.8,17.354799999999994,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),23.31157,23.472377955560013,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),1387.60532,2541.6128761559985,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),571.35,841.5225999999986,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.5,3.2856,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),17.9,13.975199999999996,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),25.61836,33.95988236000001,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),13159.31736,7889.327864919998,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),485.35,1991.9258,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.4,3.292799999999999,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),19.4,8.857600000000005,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),13.44253,38.30017762704,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),551.09584,2685.297192096002,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),280.4,689.4834,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.1,3.3392,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),20.9,12.712800000000001,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),3.67242,30.846642880000008,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),1160.21863,2512.9347147399976,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),304.25,914.1487999999977,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.7,3.886,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),12.4,9.0268,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),25.26597,31.128908200000012,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),4222.63989,7390.748851120001,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),1569.45,1236.1550000000002,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,4.7,3.8364,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),1.4,9.544400000000001,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),29.8828,32.20780316000002,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),1905.75042,3850.0760537759907,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),400.6,459.664200000002,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,3.0,3.307200000000001,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),18.0,25.053600000000028,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),15.24253,10.36895563168003,HTE
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),9514.719978,6485.902067235999,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),1443.5,1501.5554000000002,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,5.8,5.994000000000003,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),1.0,5.4288,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),36.28737201,40.17908664,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,Activity (kg mol-1 h-1),3525.81752,5225.094831392001,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Mw (kDa),134.5,941.5294000000005,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPC Ð,2.9,4.775599999999999,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,GPCIR Incorporation (wt%),23.7,10.364799999999999,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,1,5,DSC α (%),22.97,27.18475568000001,meso
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),7648.5775,7839.676391359998,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),826.0,680.4395999999982,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.4,4.179599999999999,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),11.1,9.092799999999995,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),41.0,17.84208615999997,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),7741.53368,6426.661981519998,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),1273.0,1309.7819999999992,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,4.9,4.451599999999998,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),5.3,4.634800000000005,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),39.0,32.43037735999999,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),5203.95582,6009.566041919999,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),176.0,171.13440000000332,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.6,3.1735999999999973,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),17.4,9.2008,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),33.0,21.07151656000005,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),7066.93736,5010.063777640003,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),874.0,693.9585999999993,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,4.7,6.134399999999994,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),4.9,4.258400000000029,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),45.0,40.599701119999985,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),3837.11632,6563.324453840003,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),123.0,152.46560000000068,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.2,3.3099999999999974,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),18.6,4.272799999999987,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),22.0,21.67468968000004,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),7228.5655,7094.361504480001,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),3193.0,2859.002800000003,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,4.4,4.688799999999999,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),0.0,0.01880000000006099,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),65.0,72.18254743999995,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),4899.67504,4670.348981759999,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),1435.0,1828.0071999999998,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,6.6,5.6968000000000005,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),0.0,6.394884621840902e-14,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),77.0,72.91600679999993,bench
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),3333.17156,5643.675113608,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),3954.0,3668.7071999999985,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.2,3.3512000000000004,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),0.0,0.056800000000061246,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),67.0,64.50336719999999,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),8546.97913,7806.707697852002,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),3897.0,3191.956799999998,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,2.6,4.0596,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),0.0,0.03200000000006398,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),64.0,62.06611939999998,meso
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),1223.40346,2823.0285053599914,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),587.1,599.4326000000001,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,2.7,3.1500000000000004,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),29.2,25.667999999999992,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),6.96522,8.081146319999966,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),5413.59907,10856.692257159997,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),4259.65,4070.2045999999905,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,2.3,2.4488000000000025,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),0.0,0.012800000000060763,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),65.89829,64.39571124000005,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),2604.93449,3999.7787595280024,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),1665.4,1036.8429000000008,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,4.1,3.3807999999999994,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),5.8,16.885999999999996,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),23.31157,20.757255496091975,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),2093.56072,3332.343053679995,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),650.05,494.7164000000016,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.0,3.274400000000001,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),24.7,23.470399999999984,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),13.66195,7.971556079999971,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),8947.826,4517.603097607997,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),2839.35,2199.1913999999974,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.3,3.9524,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),1.1,2.119599999999993,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),49.87795,40.447548779399995,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),7213.69652,3613.7679426720074,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),2143.9,1455.3844,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.6,3.832,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),4.2,6.973599999999993,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),42.70812,34.08675285832001,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),13159.31736,6651.166112972,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),485.35,1633.8342,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.4,3.6024000000000003,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),19.4,10.382800000000001,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),13.44253,33.5434730552,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),6717.56492,6120.7948680399995,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),2002.55,3105.0963999999994,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,4.3,4.0036,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),0.0,0.014400000000062363,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),40.28976,56.771678479999935,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),1160.21863,2260.049538039992,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),304.25,639.6754000000002,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,3.7,3.3724000000000016,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),12.4,15.17079999999999,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),25.26597,24.391485119999988,HTE
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),8746.303,7136.248363675998,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),2322.0,1603.0918,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,4.2,6.729199999999996,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),3.6,5.199200000000004,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),56.06,42.77902481808,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),7287.5885,6412.95425458,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),3549.35,2376.3394,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,4.0,4.310800000000001,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),1.2,2.4644000000000137,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),46.56,43.47450810752,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),8225.55078,7257.749724863999,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),633.7,564.5251999999998,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,4.3,4.450400000000002,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),14.5,24.415999999999983,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),16.49225256,8.299621334536042,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,Activity (kg mol-1 h-1),5695.582164,4601.355233116001,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Mw (kDa),183.1,465.3439999999998,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPC Ð,2.9,3.5284000000000004,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,GPCIR Incorporation (wt%),30.4,17.855199999999986,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,1,DSC α (%),14.92,17.533459981119996,meso
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),4570.89886,4869.764904639995,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),2016.0,1994.0000000000007,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,3.3,3.552399999999999,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),0.0,0.3311999999999795,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),47.0,48.628,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),4490.86564,5711.771214919999,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),1512.0,1453.4532,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,4.0,4.172000000000001,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),4.9,3.740000000000019,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),42.0,41.917045879999996,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),6776.85226,6954.851789864003,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),1511.0,1501.9896,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,4.4,4.313999999999998,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),1.9,2.069200000000002,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),33.0,47.64910864,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),8436.06504,7715.085983284003,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),1036.0,1075.0716000000016,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,5.0,5.270399999999996,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),5.0,5.079599999999996,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),20.0,39.08888003999999,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),5179.984,6564.570023184002,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),169.0,220.6291999999935,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,2.5,2.769200000000003,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),66.6,41.96519999999997,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),0.0,2.751052920000099,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),6987.26772,7134.190469680003,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),1057.0,1164.1319999999987,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,5.0,4.645200000000003,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),2.9,3.4196000000000035,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),42.0,46.07905715999999,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),3214.76642,6404.090358000002,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),320.0,805.1440000000022,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,7.8,4.709600000000003,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),5.3,5.499199999999983,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),39.0,45.715999999999994,bench
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),5783.25284,10099.364817599993,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),2965.0,3069.6536000000033,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,5.0,3.511199999999999,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),0.0,0.03999999999998316,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),56.0,55.35318919999993,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),6481.37345,9502.175398280004,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),4061.0,3724.8507999999947,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,2.9,2.689199999999997,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),0.0,0.03439999999997667,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),79.0,70.43314820000005,meso
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),1774.91,4744.30563624,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),3588.45,3253.718800000004,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,3.2,3.6292,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),0.2,0.35799999999997567,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),67.27281,65.99225316000012,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),1360.97264,4906.703342852001,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),1818.75,1820.7973999999992,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,3.8,3.9372000000000003,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),2.1,4.319600000000012,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),49.29717,42.35720964,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),1624.77071,3472.1864583120055,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),977.85,759.7194000000017,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,3.3,3.6047999999999996,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),12.9,14.548400000000012,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),40.29577,24.619381560000015,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),4430.62788,7796.833604175999,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),3075.8,1938.7941999999996,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,2.8,3.276399999999998,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),0.5,8.730399999999998,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),50.85826,31.795710427759992,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),3256.53912,5102.961437440003,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),3023.45,2040.0425999999989,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,3.1,5.190000000000002,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),0.8,0.35799999999997567,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),63.58942,69.47917396000005,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),2031.23121,5616.101314528,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),1305.4,1454.9807999999998,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,4.0,4.500000000000001,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),7.1,5.503600000000003,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),37.09529,38.98668544,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),24764.0565,18852.074491199975,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),4219.15,3304.155799999998,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,2.7,2.808799999999998,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),0.2,1.500799999999984,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),41.67133,58.555691239999994,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),1392.26236,3450.78836544,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),2063.2,1656.419,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,4.3,5.7160000000000055,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),0.0,0.4179999999999726,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),46.6843,73.47758072,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),343.28913,3097.7806572119953,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),345.9,363.42839999999774,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,4.1,4.272400000000001,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),13.0,8.182400000000012,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),22.00669,33.9825558,HTE
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),7367.39,7597.710319068,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),2261.5,2203.2981999999984,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,4.0,4.11,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),2.7,6.103200000000009,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),38.24914676,33.91065615512,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),8426.946146,5730.392888304,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),846.9,918.3759999999969,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,5.4,3.7232,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),17.5,16.928400000000003,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),23.76047782,25.20309443332004,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),6481.248227,6522.540349299999,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),2236.0,2867.5121999999965,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,3.6,4.388799999999999,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),2.3,1.9256000000000046,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),34.9,44.362447721200006,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,Activity (kg mol-1 h-1),10253.96098,6739.783042024,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Mw (kDa),335.2,513.0553999999978,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPC Ð,3.3,3.3440000000000003,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,GPCIR Incorporation (wt%),33.2,24.921600000000034,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,2,DSC α (%),7.66,8.542165343672025,meso
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),4391.24704,4590.149545948,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),1497.0,1532.6751999999997,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.8,3.9232000000000005,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),3.1,4.747599999999991,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),44.0,42.25903303999999,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),8003.54582,6683.60962856,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),661.0,617.8863999999985,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,4.2,3.4056000000000015,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),9.1,12.646400000000005,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),17.0,30.60692928000001,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),6087.91234,5943.65681028,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),161.0,324.3618000000008,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,2.7,3.1144,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),46.5,35.79600000000003,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),0.0,9.047568559999966,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),6954.90666,4483.668062600006,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),145.0,156.56299999999783,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.2,3.429999999999999,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),3.4,17.597599999999996,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),20.0,28.13144716000004,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),7036.82088,5631.83383048,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),3095.0,3280.6933999999983,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,4.5,3.9404,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),0.0,0.034399999999994435,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),68.0,65.99492332000005,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),6734.7678,6043.69595584,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),2011.0,1984.3512,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,5.6,5.801600000000009,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),0.0,0.05919999999999348,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),69.0,76.67343072000001,bench
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),3003.52851,3414.4993448360037,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),3336.0,3515.213000000003,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.1,3.4856,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),0.0,0.19760000000000133,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),68.0,66.31590748000005,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),3459.59114,5235.029046032001,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),1442.0,3001.8102,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,5.6,3.8039999999999994,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),0.0,0.55440000000001,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),66.0,67.97217091999991,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),1450.7846,3529.042820967996,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),1791.0,1994.6099999999992,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,5.3,5.262000000000003,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),0.0,0.14719999999999622,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),78.0,60.22731207999996,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),12597.18302,14717.89861431998,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),2858.0,3910.492799999995,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,2.9,3.2776000000000005,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),0.0,0.05759999999999543,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),78.0,67.29836964000006,meso
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),2947.44653,6531.87044212,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),727.1,544.4485000000004,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,2.8,3.2707999999999986,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),35.1,27.745200000000025,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),0.0,8.83120883753206,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),2735.81507,5147.752447588002,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),2751.0,2562.3272000000015,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.2,3.2756,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),1.0,2.418800000000009,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),40.60276,45.57095563600001,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),9053.40913,13410.241878919991,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),4446.95,4140.872800000001,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,2.3,2.6728000000000023,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),0.0,0.07840000000000025,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),66.86833,60.21569036000003,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),3914.65109,7839.111549776003,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),638.7,726.4992999999985,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.0,3.576399999999999,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),28.9,24.437600000000018,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),0.0,12.459861669220022,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),5450.3994,6363.483082400001,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),635.3,648.9613999999982,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,2.9,3.5192000000000005,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),31.3,32.34159999999996,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),18.90147,10.002535583656027,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),551.09584,1364.598610119997,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),280.4,481.53659999999763,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.1,3.5588,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),20.9,16.426799999999986,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),3.67242,25.221824320000003,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),17824.48171,13980.968057799993,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),3231.95,3295.8121999999976,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.2,3.4784000000000006,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),0.2,0.05559999999999299,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),44.63276,56.065095679999956,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),1905.75042,3882.3702861760016,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),400.6,649.1049999999998,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.0,3.4543999999999997,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),18.0,21.584000000000024,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),15.24253,14.024685403079996,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),13850.83445,9298.94244,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),219.1,1858.7118,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,2.6,5.056800000000003,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),24.6,3.330400000000001,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),7.67355,38.140288919999996,HTE
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),3525.81752,4573.714586572003,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),134.5,745.7171999999997,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,2.9,4.567200000000001,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),23.7,11.114399999999996,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),22.97,26.880054344720033,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),8660.127416,7581.778108120002,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),347.4,367.5845999999992,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,3.0,3.4683999999999986,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),27.4,28.923200000000037,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),10.15,8.310176015536072,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,Activity (kg mol-1 h-1),3923.180801,5073.825910200001,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Mw (kDa),155.3,588.0974000000015,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPC Ð,2.8,3.994,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,GPCIR Incorporation (wt%),20.5,14.091600000000007,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,3,DSC α (%),22.33,23.396008119999998,meso
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),4859.8091,5350.622646108001,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),1971.0,1879.6546,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.5,3.5952,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),0.0,0.6760000000000304,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),48.0,47.064588280000024,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),6453.46176,6444.912228104,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),290.0,436.1659999999956,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.4,3.6479999999999997,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),14.7,12.288800000000013,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),17.0,20.24228615999999,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),4833.99938,3503.805253219998,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),191.0,417.97100000000114,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.7,3.0360000000000005,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),23.5,22.988400000000006,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),24.0,13.680072120000009,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),3883.84958,2470.878511739999,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),210.0,419.8218000000031,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.0,2.8268000000000026,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),29.4,30.883600000000023,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),13.0,2.884513200000015,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),7437.4197,5924.37851728,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),2618.0,2298.5386000000003,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,5.0,5.060399999999997,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),0.0,0.07720000000003502,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),78.0,66.35608056000001,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),4359.76936,4414.880704879994,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),1491.0,1364.5888000000011,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,6.5,6.637600000000011,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),0.0,0.6996000000000286,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),83.0,70.13179519999991,bench
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),16028.73323,10673.458341159992,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),3657.0,2551.7831999999985,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,4.2,5.403999999999999,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),0.0,0.5036000000000271,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),77.0,68.33240187999996,meso
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),1387.60532,1919.6161772319838,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),571.35,550.8248000000008,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.5,3.1480000000000006,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),17.9,17.62960000000001,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),25.61836,19.62133743999999,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),6948.10114,7157.6103462,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),3752.3,3199.284999999998,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.4,3.1776,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),0.0,0.2492000000000285,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),64.98703,55.81183744,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),3998.5067,4850.784370299998,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),2281.0,1699.9798000000003,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.6,3.8544,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),3.1,5.795200000000008,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),42.92143,38.75665389608,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),2562.6184,3548.7252591440006,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),1462.05,892.8227999999983,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.6,3.8312,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),8.2,10.923600000000004,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),35.20474,29.982761080000024,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),7514.28585,6802.294935327999,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),648.1,777.0125999999989,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,2.9,4.0888,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),31.7,17.604000000000013,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),17.99962,19.11597819775996,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),579.69903,1363.5160125999937,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),196.1,435.15160000000196,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.1,2.9692000000000025,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),36.5,28.45400000000003,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),0.0,0.23092396000000548,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),1643.86726,4426.283673260003,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),461.05,774.4668000000005,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,5.2,4.0972,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),6.9,10.878800000000002,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),29.63061,27.241148992959964,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),4222.63989,10896.479937111999,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),1569.45,1368.1965999999984,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,4.7,3.6116,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),1.4,11.197999999999997,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),29.8828,28.483699169839987,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),2123.41227,6006.698075104,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),654.4,1264.7357999999995,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.6,4.002000000000001,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),8.5,8.183200000000003,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),33.32358,32.536319433360006,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),2832.45525,5982.728344247999,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),1525.15,695.0248000000014,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,5.0,3.3091999999999993,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),5.2,21.828800000000022,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),28.88328,10.735015550640018,HTE
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),5712.466,6977.241358632002,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),411.45,572.6310000000035,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,4.6,4.096799999999999,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),27.8,15.930800000000001,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),10.25788396,17.41176769195994,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),7772.3065,7394.8852603840005,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),641.875,824.8248000000023,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,4.8,3.792,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),20.5,16.781600000000008,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),4.970750853,15.960462509319942,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),5906.313,4366.212542836001,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),165.4,539.5214000000021,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.0,3.3023999999999987,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),19.6,25.0124,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),11.9,15.682070256399992,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),5752.745543,5697.478592752001,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),1314.7,1527.6073999999999,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,7.4,4.2048000000000005,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),8.0,6.321199999999999,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),27.11,37.34907416884,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,Activity (kg mol-1 h-1),4637.078,3113.5251356560066,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Mw (kDa),341.2,633.3394000000019,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPC Ð,3.8,2.958,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,GPCIR Incorporation (wt%),21.3,26.0372,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,4,DSC α (%),11.93,12.010042384920041,meso
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),7014.3723,5729.067062634828,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),1674.0,1623.6709728574517,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,4.0,4.126083283829349,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),0.7,1.9756968970556752,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),48.0,42.471308924256164,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),5079.82428,5580.938972142265,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),182.0,358.49867414670985,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,3.1,3.476858621275127,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),15.3,15.469562042008768,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),22.0,24.675366611066288,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),8025.85876,6081.860400480396,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),777.0,1066.9255825977116,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,5.6,4.849420905281969,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),4.9,6.129117719566507,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),39.0,32.81575207650868,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),4508.88744,5318.728986169158,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),181.0,889.2355802167592,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,3.7,4.897406619567683,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),5.8,6.867522481471267,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),42.0,32.18586496079439,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),3337.83546,5078.392876181924,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),153.0,852.8967938813554,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,4.1,5.038501609215716,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),11.0,7.1565135373718896,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),36.0,33.42253030549419,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),5668.47182,5936.864199361361,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),3278.0,2865.8926099329847,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,3.8,4.272240111191872,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),0.0,0.49431823962778054,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),67.0,65.85130182296258,bench
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),4038.039,13633.479656667027,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),2266.0,3307.7333625490164,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,7.2,3.625616153127918,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),0.0,0.7747534827264424,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),79.0,67.35154274886466,meso
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),4888.77824,5065.34532991757,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),4189.05,3444.8157390934575,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,2.6,3.339012139886257,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),0.0,0.35065774722008847,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),63.02491,62.27011604155132,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),4195.13414,2927.4401911271916,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),918.7,733.2636450703457,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,3.4,3.218698668831167,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),20.2,22.02808443722946,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),16.77389,14.661575614638782,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),3361.66635,6278.141660777535,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),3106.45,2413.193453977592,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,2.9,3.61360837535014,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),0.4,2.6517007843137304,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),53.97495,40.92664986287988,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),4662.80052,8304.244412546625,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),3475.7,2417.685357469656,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,2.7,3.3745313912231536,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),0.0,6.152476022408972,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),54.77065,39.94742882042345,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),6196.10733,5488.045361945233,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),995.75,1055.9630835230455,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,3.1,3.7971441473559118,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),20.1,19.62644401663696,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),6.89686,18.49486434480453,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),1396.90205,2297.5873949949664,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),480.65,387.6338131655841,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,2.8,3.0566516358641347,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),30.5,29.601900334665352,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),0.0,9.042563395196801,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),16638.29137,11684.117820588552,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),3952.7,3582.8593258823557,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,2.2,3.0648739309056947,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),0.0,0.23622046685343534,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),60.17543,57.8174008757405,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),1417.02035,2729.4985971512356,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),314.45,521.7862392095395,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,3.5,3.1580254820179805,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),23.4,23.17603000499502,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),0.0,13.917547700656705,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),31415.18742,16105.67273987152,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),3220.0,3440.7126704977327,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,3.0,3.142919999281763,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),0.3,2.192975534008495,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),47.89898,52.993882930043625,HTE
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),7160.254,9040.526020374149,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),1378.1,1782.2096836601306,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,7.8,3.902035729847495,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),5.4,8.833938562091506,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),45.87,36.730624554532916,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),3642.575,6804.726148953314,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),410.25,692.311354929972,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,3.7,4.0957301213818855,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),17.4,21.622152847805793,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),21.43,19.448036963771397,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),5101.993764,6791.989127950097,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),1778.25,1069.7418627871152,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,4.4,4.128666311858076,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),3.4,17.7137747525677,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),38.52354949,21.929661564305768,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),9514.719978,6407.995171242086,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),1443.5,1650.6278125490196,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,5.8,4.208791285403049,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),1.0,5.7813985620915105,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),36.28737201,34.12158677160247,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,Activity (kg mol-1 h-1),9518.415983,5690.012627412924,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Mw (kDa),1585.35,1578.3476484558823,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPC Ð,6.0,3.5240862363834418,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,GPCIR Incorporation (wt%),6.5,8.757331013071896,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,2,5,DSC α (%),25.88,34.63427152540961,meso
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),8436.06504,7316.9494881,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),1036.0,1113.8803999999982,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,5.0,5.093999999999996,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),5.0,5.306800000000017,bench
+10,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),20.0,38.34144204,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),5079.82428,5582.253759908002,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),182.0,224.1712000000041,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,3.1,3.4663999999999997,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),15.3,16.6704,bench
+11,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),22.0,25.535386879999997,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),5179.984,6596.547256183999,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),169.0,223.60600000000068,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,2.5,2.780000000000002,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),66.6,42.14400000000016,bench
+15,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),0.0,2.696418799999904,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),6987.26772,5544.799897679999,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),1057.0,1066.4049999999997,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,5.0,5.676800000000001,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),2.9,3.2320000000000135,bench
+16,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),42.0,36.182620359999994,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),7066.93736,4212.609700392,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),874.0,739.5698000000024,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,4.7,6.469999999999998,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),4.9,4.2840000000000265,bench
+19,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),45.0,37.92446720804,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),6954.90666,4412.032233520003,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),145.0,153.52320000000145,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,3.2,3.3947999999999987,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),3.4,17.981200000000022,bench
+21,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),20.0,26.97082776000005,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),4899.67504,4292.720546719999,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),1435.0,1786.0656000000001,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,6.6,5.748799999999995,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),0.0,-1.7763568394002505e-14,bench
+30,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),77.0,74.87684640000003,bench
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),16028.73323,17159.706309120007,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),3657.0,2915.355000000004,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,4.2,3.5476000000000005,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),0.0,0.4883999999999844,meso
+40,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),77.0,61.87668172000001,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),4038.039,17571.24442948,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),2266.0,2871.187800000005,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,7.2,3.5900000000000003,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),0.0,0.42999999999998906,meso
+41,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),79.0,62.54731095999999,meso
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),1774.91,4110.985984239995,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),3588.45,3222.3205999999973,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,3.2,3.3383999999999983,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),0.2,0.3687999999999825,HTE
+42,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),67.27281,65.24801388000002,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),5413.59907,10437.846674719996,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),4259.65,4035.534599999996,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,2.3,2.546799999999999,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),0.0,0.00959999999998118,HTE
+50,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),65.89829,64.58625203999992,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),4430.62788,4605.03716132,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),3075.8,2681.1804,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,2.8,3.251599999999998,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),0.5,2.9368,HTE
+56,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),50.85826,41.97556251536,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),7213.69652,5689.796005192001,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),2143.9,2127.226600000001,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,3.6,3.9312,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),4.2,4.819599999999985,HTE
+68,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),42.70812,37.253145885360006,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),13159.31736,7810.962294752002,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),485.35,1704.627,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,3.4,3.5888,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),19.4,11.527599999999996,HTE
+71,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),13.44253,31.209066204479992,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),1643.86726,3540.312350888002,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),461.05,1553.8324,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,5.2,4.2524,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),6.9,4.593999999999998,HTE
+79,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),29.63061,33.84201483236,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),1160.21863,2546.376436311997,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),304.25,1100.1253999999997,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,3.7,3.6759999999999997,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),12.4,10.8884,HTE
+80,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),25.26597,27.06747860040001,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),1417.02035,1804.671869519998,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),314.45,531.1384000000005,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,3.5,3.056799999999999,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),23.4,23.89079999999997,HTE
+81,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),0.0,12.237383959999999,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),2123.41227,4657.594646880001,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),654.4,1625.1798,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,3.6,4.1844,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),8.5,6.048399999999994,HTE
+84,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),33.32358,31.01873672211999,HTE
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),7287.5885,7034.9465773679985,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),3549.35,2496.1323999999986,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,4.0,3.6948,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),1.2,2.389999999999996,meso
+93,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),46.56,46.859324727839976,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),5712.466,5454.749298919998,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),411.45,946.5120000000002,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,4.6,4.4828,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),27.8,11.320799999999998,meso
+94,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),10.25788396,22.030757827840027,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),5695.582164,4317.691816668,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),183.1,489.9180000000049,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,2.9,3.6191999999999993,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),30.4,17.71200000000001,meso
+106,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),14.92,18.18218434704002,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,Activity (kg mol-1 h-1),3525.81752,4962.234087012,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Mw (kDa),134.5,1007.3346000000008,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPC Ð,2.9,4.594,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,GPCIR Incorporation (wt%),23.7,11.2104,meso
+107,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,1,DSC α (%),22.97,25.253554928840025,meso
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),4391.24704,5923.698066139999,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),1497.0,1431.854,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.8,4.2508,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),3.1,3.451200000000016,bench
+1,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),44.0,32.77018872000001,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),7648.5775,7733.699639400007,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),826.0,689.6280000000032,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.4,4.153600000000001,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),11.1,9.180800000000001,bench
+2,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),41.0,18.146929360000104,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),4490.86564,6056.51030662,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),1512.0,1396.7759999999998,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,4.0,4.3392,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),4.9,3.5916000000000183,bench
+4,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),42.0,32.21256608000001,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),7014.3723,5859.504978080001,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),1674.0,1742.216,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,4.0,3.9600000000000004,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),0.7,1.0675999999999775,bench
+6,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),48.0,40.456,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),7741.53368,7301.082813456001,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),1273.0,1168.639799999998,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,4.9,4.685199999999997,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),5.3,4.794400000000014,bench
+7,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),39.0,25.211334359999995,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),7437.4197,5534.81437192,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),2618.0,2303.922200000002,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,5.0,5.1732000000000005,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),0.0,0.09879999999999178,bench
+28,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),78.0,67.98879592000002,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),6734.7678,5246.834342720002,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),2011.0,1874.289999999999,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,5.6,5.885600000000006,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),0.0,0.06679999999999175,bench
+29,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),69.0,72.57157680000009,bench
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),4195.13414,2132.987519747982,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),918.7,685.933800000001,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.4,2.9903999999999993,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),20.2,25.33880000000002,HTE
+47,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),16.77389,12.662681660472003,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),3361.66635,6288.717808148,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),3106.45,2839.781399999998,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,2.9,3.2428000000000012,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),0.4,1.1399999999999917,HTE
+51,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),53.97495,47.56467079999999,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),2735.81507,5677.420701743999,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),2751.0,2338.8160000000025,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.2,3.4195999999999995,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),1.0,3.6224000000000194,HTE
+52,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),40.60276,43.22149582986398,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),2604.93449,4629.685516164,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),1665.4,802.2040999999995,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,4.1,3.2468000000000004,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),5.8,24.274399999999993,HTE
+53,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),23.31157,15.422069217284026,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),6196.10733,5128.926350391996,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),995.75,1062.6219000000006,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.1,4.178000000000001,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),20.1,17.89640000000001,HTE
+57,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),6.89686,16.504432789740054,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),6948.10114,6914.88434504,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),3752.3,3255.5117999999957,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.4,3.154800000000001,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),0.0,0.16239999999998922,HTE
+62,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),64.98703,56.45379775999993,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),551.09584,1701.2220936800086,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),280.4,471.65040000000363,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.1,3.5256,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),20.9,15.942799999999993,HTE
+76,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),3.67242,24.841133680000016,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),4222.63989,8100.242052792,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),1569.45,1325.0983999999994,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,4.7,3.938,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),1.4,8.092800000000004,HTE
+83,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),29.8828,32.53162588964,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),1905.75042,4263.404759375999,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),400.6,418.7942999999955,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.0,3.239199999999999,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),18.0,25.9568,HTE
+85,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),15.24253,11.449840754691976,HTE
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),7160.254,10504.811655975998,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),1378.1,1652.5432,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,7.8,4.343199999999999,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),5.4,7.306000000000011,meso
+90,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),45.87,40.30212118712,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),5101.993764,7695.892884831998,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),1778.25,1031.3804000000005,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,4.4,4.885200000000001,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),3.4,16.395999999999994,meso
+96,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),38.52354949,22.65246217035194,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),8225.55078,7257.8803537039985,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),633.7,562.0492999999997,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,4.3,4.521200000000001,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),14.5,24.333199999999984,meso
+98,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),16.49225256,9.237345070819934,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),5906.313,4276.852323375998,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),165.4,538.3050000000017,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.0,3.329600000000001,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),19.6,25.6256,meso
+102,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),11.9,14.37993416295998,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),3923.180801,4208.602576416005,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),155.3,403.8064000000011,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,2.8,3.5059999999999993,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),20.5,17.134400000000017,meso
+109,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),22.33,24.224938951280002,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,Activity (kg mol-1 h-1),4637.078,4225.028769000004,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Mw (kDa),341.2,471.1595999999988,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPC Ð,3.8,3.0616000000000008,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,GPCIR Incorporation (wt%),21.3,27.440399999999997,meso
+110,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,2,DSC α (%),11.93,11.992351647520021,meso
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),6453.46176,6433.695917131997,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),290.0,435.4663999999989,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.4,3.6428000000000003,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),14.7,12.242399999999998,bench
+8,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),17.0,20.27832616000001,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),6087.91234,4984.67602576,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),161.0,331.628400000003,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,2.7,2.988400000000003,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),46.5,37.06639999999995,bench
+14,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),0.0,6.314777640000045,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),8025.85876,6437.308248479997,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),777.0,670.8080000000019,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,5.6,4.3876,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),4.9,5.457199999999975,bench
+17,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),39.0,30.591811600000007,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),7036.82088,4797.107307759999,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),3095.0,3230.2869999999975,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,4.5,3.8224,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,0.06279999999998687,bench
+26,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),68.0,68.59384300000002,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),7228.5655,6348.406219439998,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),3193.0,2851.8238000000006,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,4.4,4.494399999999999,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,0.04439999999996935,bench
+27,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),65.0,73.49782844000006,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),4359.76936,4456.202387839999,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),1491.0,1412.5904,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,6.5,6.665199999999998,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,0.593599999999963,bench
+31,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),83.0,71.33558359999998,bench
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),3003.52851,3403.9986077879976,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),3336.0,2796.1728000000003,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.1,4.1132,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,0.17719999999999736,meso
+32,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),68.0,67.40444400000007,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),3333.17156,5552.029690112,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),3954.0,3807.306200000001,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.2,3.116799999999998,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,0.03679999999995687,meso
+35,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),67.0,66.92551188,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),8546.97913,7636.448125624,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),3897.0,3128.990800000003,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,2.6,4.072,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,0.06639999999995538,meso
+36,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),64.0,61.61786463999996,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),12597.18302,12902.976707999991,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),2858.0,3651.0160000000083,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,2.9,3.4979999999999984,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,0.11519999999995711,meso
+39,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),78.0,71.98002319999995,meso
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),1223.40346,3052.7372184799947,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),587.1,596.0763999999986,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,2.7,3.2359999999999998,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),29.2,24.49760000000002,HTE
+45,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),6.96522,9.593222240000046,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),2947.44653,5490.852237919999,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),727.1,586.3260000000004,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,2.8,3.347599999999999,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),35.1,27.68760000000001,HTE
+48,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),0.0,6.058119928712088,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),9053.40913,7123.168817600008,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),4446.95,3898.3205999999977,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,2.3,2.6495999999999986,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,1.0875999999999646,HTE
+54,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),66.86833,68.57276723999999,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),4662.80052,6227.375316920003,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),3475.7,2618.1277999999998,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,2.7,3.0003999999999977,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.0,5.057199999999999,HTE
+55,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),54.77065,43.448442959999994,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),2093.56072,3056.724020919994,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),650.05,505.1031999999974,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.0,3.2372000000000005,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),24.7,23.853200000000022,HTE
+65,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),13.66195,7.12203528000007,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),8947.826,5358.309716548,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),2839.35,2301.573799999998,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.3,3.7364000000000006,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),1.1,2.3596000000000092,HTE
+67,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),49.87795,43.18155808804,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),24764.0565,14793.796884640005,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),4219.15,3329.297200000008,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,2.7,2.820000000000002,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.2,3.5199999999999765,HTE
+70,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),41.67133,57.92780828000003,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),17824.48171,11797.819052479996,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),3231.95,3234.8166000000056,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.2,3.5731999999999986,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.2,0.17119999999995983,HTE
+82,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),44.63276,56.393343720000004,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),31415.18742,13428.621467319988,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),3220.0,2742.4058000000014,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.0,3.9244000000000003,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),0.3,4.62479999999997,HTE
+86,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),47.89898,57.93545928000001,HTE
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),3642.575,6579.717528864003,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),410.25,629.2961999999999,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.7,4.471199999999998,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),17.4,21.52159999999999,meso
+92,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),21.43,20.371654599320053,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),7367.39,6423.890773420002,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),2261.5,2636.9236000000024,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,4.0,3.9892,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),2.7,2.6587999999999976,meso
+95,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),38.24914676,41.31019707047998,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,Activity (kg mol-1 h-1),8660.127416,7779.376929708004,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Mw (kDa),347.4,414.2229999999995,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPC Ð,3.0,3.6247999999999996,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,GPCIR Incorporation (wt%),27.4,29.413600000000045,meso
+108,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,3,DSC α (%),10.15,7.573699090600016,meso
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),4570.89886,6293.370386736,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),2016.0,1841.9686000000006,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.3,3.9807999999999995,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),0.0,1.2256000000000338,bench
+0,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),47.0,49.39849860000002,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),4859.8091,6501.276869656,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),1971.0,1861.8628000000003,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.5,4.032399999999999,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),0.0,1.3244000000000238,bench
+3,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),48.0,49.51059880000001,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),6776.85226,7170.191098479998,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),1511.0,1418.263,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,4.4,4.486,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),1.9,1.9264000000000365,bench
+9,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),33.0,43.909559000000016,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),3214.76642,6528.9438892,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),320.0,852.0919999999974,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,7.8,4.7743999999999955,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),5.3,5.1083999999999845,bench
+22,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),39.0,46.90799999999997,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),3837.11632,6770.140283919998,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),123.0,145.8936000000058,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.2,3.239200000000001,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),18.6,3.80439999999998,bench
+24,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),22.0,20.63868967999997,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),5668.47182,6973.327107840005,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),3278.0,3056.6479999999938,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.8,4.4832,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),0.0,0.07439999999996516,bench
+25,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),67.0,67.42399999999998,bench
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),3459.59114,4898.333191119998,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),1442.0,2867.0502000000038,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,5.6,4.1975999999999996,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),0.0,0.0071999999999619035,meso
+33,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),66.0,72.62400536000004,meso
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),1360.97264,3065.7762355399936,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),1818.75,1272.3094000000008,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.8,4.2044,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),2.1,7.894799999999998,HTE
+43,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),49.29717,34.53367370704,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),1624.77071,3139.05426377601,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),977.85,789.3313999999981,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.3,3.5915999999999992,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),12.9,14.595200000000009,HTE
+44,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),40.29577,25.314831239999997,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),4888.77824,4519.122581612003,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),4189.05,3789.012999999998,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,2.6,3.2124000000000015,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),0.0,0.08399999999997654,HTE
+46,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),63.02491,65.96665323999997,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),3256.53912,3972.3521857600012,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),3023.45,2916.8354000000036,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.1,4.0268,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),0.8,0.125999999999987,HTE
+58,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),63.58942,64.14647548000002,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),2031.23121,3853.761420303997,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),1305.4,821.9327999999978,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,4.0,4.621599999999999,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),7.1,9.4152,HTE
+59,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),37.09529,25.883317640000023,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),1396.90205,2024.3329558000141,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),480.65,359.3271999999952,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,2.8,2.937600000000003,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),30.5,30.810000000000016,HTE
+61,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),0.0,7.767416760000046,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),3998.5067,4797.346768548,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),2281.0,1280.0621999999998,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.6,5.463999999999997,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),3.1,6.0064,HTE
+63,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),42.92143,33.1360648,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),2562.6184,2812.3470148640004,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),1462.05,800.9822000000005,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.6,3.798,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),8.2,12.018399999999996,HTE
+64,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),35.20474,28.667028519999995,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),16638.29137,13042.391230679998,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),3952.7,3649.907800000002,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,2.2,2.8328,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),0.0,0.10199999999999854,HTE
+66,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),60.17543,56.97957592,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),5450.3994,6113.65438276,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),635.3,686.5376000000011,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,2.9,3.5943999999999994,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),31.3,27.654799999999987,HTE
+73,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),18.90147,11.88278766400008,HTE
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),8426.946146,5765.056722792002,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),846.9,920.9095999999998,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,5.4,3.620399999999999,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),17.5,17.77920000000001,meso
+97,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),23.76047782,25.244122792319946,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),7772.3065,7374.121510616001,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),641.875,793.4816000000012,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,4.8,3.746,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),20.5,17.252799999999983,meso
+99,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),4.970750853,13.96512721364003,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),9514.719978,5890.232835303999,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),1443.5,1547.722,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,5.8,5.928,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),1.0,4.021599999999985,meso
+100,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),36.28737201,37.68179644,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),9518.415983,6421.112445732,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),1585.35,1786.0582000000004,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,6.0,3.650399999999999,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),6.5,7.380000000000006,meso
+101,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),25.88,38.240106762239996,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,Activity (kg mol-1 h-1),10253.96098,6347.626909744,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Mw (kDa),335.2,524.8948000000023,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPC Ð,3.3,3.2684000000000006,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,GPCIR Incorporation (wt%),33.2,25.719999999999978,meso
+104,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,4,DSC α (%),7.66,7.369843822720043,meso
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),8003.54582,6686.142530719999,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),661.0,645.6979999999959,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,4.2,3.3992000000000004,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),9.1,12.528799999999999,bench
+5,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),17.0,31.820658187040003,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),4833.99938,3098.428839283997,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),191.0,527.6197999999972,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,3.7,3.0708,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),23.5,22.656799999999993,bench
+12,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),24.0,15.428678560000051,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),3883.84958,2729.7751667239922,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),210.0,412.61999999999557,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,3.0,2.8992,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),29.4,30.307600000000022,bench
+13,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),13.0,3.9410749600001296,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),5203.95582,6071.02267104,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),176.0,183.37760000000367,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,3.6,3.228800000000003,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),17.4,9.1824,bench
+18,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),33.0,21.494689680000015,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),4508.88744,7198.2570945359985,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),181.0,774.5744000000001,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,3.7,5.3536,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),5.8,5.20040000000002,bench
+20,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),42.0,38.17205934452,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),3337.83546,5558.524027703999,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),153.0,569.1882000000005,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,4.1,6.230799999999999,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),11.0,5.962000000000005,bench
+23,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),36.0,37.42141557628,bench
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),1450.7846,5934.25934472,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),1791.0,1790.0959999999995,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,5.3,5.5724,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),0.0,0.2815999999999992,meso
+34,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),78.0,68.5003991599999,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),5783.25284,12008.541446959993,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),2965.0,3361.6969999999997,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,5.0,3.4392,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),0.0,0.1972000000000076,meso
+37,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),56.0,60.992610880000036,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),6481.37345,9561.719092000001,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),4061.0,3749.2626000000005,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,2.9,2.673599999999997,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),0.0,0.03919999999999746,meso
+38,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),79.0,70.22728671999988,meso
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),1387.60532,1689.8714576479942,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),571.35,691.2549999999993,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,3.5,3.2208000000000023,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),17.9,16.0916,HTE
+60,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),25.61836,22.574170959999996,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),3914.65109,6550.230544976001,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),638.7,591.4865999999972,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,3.0,3.1003999999999996,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),28.9,30.598000000000027,HTE
+69,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),0.0,6.423650517543997,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),7514.28585,6569.7989418,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),648.1,826.7755999999965,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,2.9,4.2344,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),31.7,17.54239999999998,HTE
+72,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),17.99962,20.04936236079999,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),1392.26236,5441.741578519999,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),2063.2,2415.510000000002,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,4.3,4.382,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),0.0,0.7740000000000045,HTE
+74,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),46.6843,65.24391791999997,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),343.28913,2595.488708360008,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),345.9,721.5106,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,4.1,4.833599999999999,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),13.0,7.226000000000002,HTE
+75,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),22.00669,32.907481559999994,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),579.69903,1380.3984899199895,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),196.1,437.44079999999553,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,3.1,2.958,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),36.5,28.63000000000003,HTE
+77,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),0.0,0.2202071200001825,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),6717.56492,9495.812654280002,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),2002.55,3074.259800000001,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,4.3,3.9604,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),0.0,0.3060000000000045,HTE
+78,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),40.28976,60.32286687999998,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),13850.83445,9892.192181520011,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),219.1,1907.0711999999996,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,2.6,5.084000000000003,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),24.6,3.2907999999999884,HTE
+87,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),7.67355,39.15716536,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),2832.45525,6873.6074952,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),1525.15,863.2485999999996,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,5.0,3.379200000000001,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),5.2,22.95919999999999,HTE
+88,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),28.88328,11.227871663679956,HTE
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),8746.303,8129.564902256002,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),2322.0,2363.982399999999,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,4.2,5.285199999999995,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),3.6,3.639199999999988,meso
+91,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),56.06,46.59642087796,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),6481.248227,6451.050911816,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),2236.0,3026.172200000001,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,3.6,3.99,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),2.3,1.3795999999999946,meso
+103,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),34.9,46.29544605508,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,Activity (kg mol-1 h-1),5752.745543,5832.05301018,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Mw (kDa),1314.7,1829.5722000000003,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPC Ð,7.4,4.285200000000001,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,GPCIR Incorporation (wt%),8.0,4.265999999999995,meso
+105,Combined__AllMaterials_5Output,ExtraTreesMultiOutput,3,5,DSC α (%),27.11,37.2759822016,meso

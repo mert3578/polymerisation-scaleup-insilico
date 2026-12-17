@@ -1,0 +1,1636 @@
+RowID,Task,Model,Repeat,Fold,Target,Actual,Predicted,Scale
+2,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),7648.5775,3021.274796999219,bench
+2,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),826.0,1873.5161730958803,bench
+2,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,3.4,3.1300991171658152,bench
+2,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),11.1,10.557316532190697,bench
+2,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),41.0,35.97635950474444,bench
+4,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),4490.86564,4155.74163705523,bench
+4,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),1512.0,2133.0948286551916,bench
+4,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,4.0,3.695860948362115,bench
+4,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),4.9,5.54859447454348,bench
+4,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),42.0,48.39634060197286,bench
+8,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),6453.46176,3201.1140457880715,bench
+8,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),290.0,1279.225728079391,bench
+8,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,3.4,3.5556435848696166,bench
+8,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),14.7,12.024806181103953,bench
+8,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),17.0,33.09125091877447,bench
+10,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),8436.06504,4305.69900253972,bench
+10,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),1036.0,1516.420385624033,bench
+10,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,5.0,4.132768300819795,bench
+10,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),5.0,7.108399474123318,bench
+10,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),20.0,45.261107587456785,bench
+14,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),6087.91234,1188.395732748786,bench
+14,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),161.0,-838.8759564476013,bench
+14,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,2.7,2.3274077841026957,bench
+14,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),46.5,41.25614416723603,bench
+14,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),0.0,-17.064118154204223,bench
+22,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),3214.76642,5091.189869860052,bench
+22,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),320.0,842.5833743266949,bench
+22,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,7.8,5.009543570560305,bench
+22,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),5.3,6.656447243591253,bench
+22,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),39.0,47.65146194243405,bench
+29,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),6734.7678,5578.875305039747,bench
+29,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),2011.0,1807.8288647774816,bench
+29,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,5.6,4.749374319050343,bench
+29,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),0.0,2.00119614130678,bench
+29,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),69.0,58.8308761525248,bench
+48,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),2947.44653,644.8136264438499,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),727.1,-243.9878377027394,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,2.8,3.1382668340585327,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),35.1,32.00712640388483,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),0.0,-8.425082481676597,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),4662.80052,10628.488941230564,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),3475.7,3713.3441533414175,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,2.7,2.6798281183816473,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),0.0,1.2404666358794856,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),54.77065,51.054847107364445,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),3256.53912,4900.524211728903,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),3023.45,1892.8684473538801,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,3.1,4.01007373045504,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),0.8,3.439865387728714,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),63.58942,50.48648949752496,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),2031.23121,3683.3449158041853,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),1305.4,1282.1782482506694,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,4.0,3.63752853829823,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),7.1,9.26543264479316,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),37.09529,35.431732912528986,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),7514.28585,7534.2327828674215,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),648.1,1587.6770804197565,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,2.9,3.230174544759297,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),31.7,13.920281157723306,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),17.99962,19.815783933711607,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),5450.3994,6688.403624480703,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),635.3,423.3832916894321,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,2.9,5.053761001847757,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),31.3,32.548481553249644,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),18.90147,12.874544984716781,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),579.69903,1392.4947164781215,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),196.1,-750.8325127593225,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,3.1,3.151007217651515,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),36.5,26.726988874591846,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),0.0,-3.2111425869358357,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),17824.48171,9754.383101406322,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),3231.95,2421.176069325226,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,3.2,3.8706449298334173,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),0.2,2.129628229879523,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),44.63276,52.832756707049114,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),13850.83445,11217.422904763444,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),219.1,2525.585131407771,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,2.6,3.5274521990469707,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),24.6,4.269589527923108,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),7.67355,44.885139472708545,HTE
+90,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),7160.254,10605.483339313065,meso
+90,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),1378.1,2423.839284092393,meso
+90,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,7.8,4.517802515800739,meso
+90,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),5.4,1.4148627575442623,meso
+90,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),45.87,53.20298598610469,meso
+94,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),5712.466,5549.526303331893,meso
+94,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),411.45,-142.01344996751027,meso
+94,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,4.6,5.247300298580133,meso
+94,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),27.8,23.588926276749184,meso
+94,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),10.25788396,10.442229287030024,meso
+98,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),8225.55078,5093.529835280622,meso
+98,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),633.7,394.3407375175602,meso
+98,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,4.3,4.8380558143455294,meso
+98,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),14.5,22.42115738742605,meso
+98,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),16.49225256,12.477622784703264,meso
+102,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),5906.313,2196.787653184093,meso
+102,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),165.4,250.11015745781265,meso
+102,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,3.0,4.306043035930889,meso
+102,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),19.6,16.774664282227086,meso
+102,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),11.9,17.334406543560128,meso
+106,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),5695.582164,4638.073232434828,meso
+106,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),183.1,227.52586838778757,meso
+106,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,2.9,4.773366199845619,meso
+106,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),30.4,15.142469452249944,meso
+106,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),14.92,20.13409236945631,meso
+108,Combined__AllMaterials_5Output,PLSRegression,1,1,Activity (kg mol-1 h-1),8660.127416,357.0303214339474,meso
+108,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Mw (kDa),347.4,-267.30593817589624,meso
+108,Combined__AllMaterials_5Output,PLSRegression,1,1,GPC Ð,3.0,4.044589348533918,meso
+108,Combined__AllMaterials_5Output,PLSRegression,1,1,GPCIR Incorporation (wt%),27.4,29.204872854133438,meso
+108,Combined__AllMaterials_5Output,PLSRegression,1,1,DSC α (%),10.15,0.010265457822129065,meso
+0,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),4570.89886,5258.282082259962,bench
+0,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),2016.0,2826.597432781607,bench
+0,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.3,3.347742608215574,bench
+0,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.0,0.8402732480730961,bench
+0,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),47.0,57.42884316769086,bench
+9,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),6776.85226,5251.875628123528,bench
+9,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),1511.0,1759.3987246423308,bench
+9,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,4.4,4.139297997205079,bench
+9,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),1.9,4.804753921756253,bench
+9,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),33.0,49.53905369885926,bench
+12,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),4833.99938,3473.010342601072,bench
+12,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),191.0,561.7085921662903,bench
+12,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.7,3.8185981829643025,bench
+12,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),23.5,17.073559432740247,bench
+12,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),24.0,24.415369397788584,bench
+13,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),3883.84958,3017.8598163307993,bench
+13,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),210.0,192.20795829941449,bench
+13,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.0,3.707582926587423,bench
+13,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),29.4,21.636545610732885,bench
+13,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),13.0,16.511675735717912,bench
+24,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),3837.11632,4089.64841016272,bench
+24,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),123.0,-108.32579114032501,bench
+24,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.2,4.7710850935282805,bench
+24,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),18.6,16.340053287906336,bench
+24,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),22.0,25.599477964314843,bench
+28,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),7437.4197,5719.474567225451,bench
+28,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),2618.0,2047.0074842287838,bench
+28,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,5.0,4.2110782947917365,bench
+28,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.0,2.19507152515051,bench
+28,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),78.0,55.5062340817438,bench
+31,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),4359.76936,5695.404033298505,bench
+31,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),1491.0,921.2836881053212,bench
+31,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,6.5,5.037222879408244,bench
+31,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.0,6.410881832094154,bench
+31,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),83.0,47.067776470055854,bench
+37,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),5783.25284,7546.451171358288,meso
+37,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),2965.0,1778.6191037548742,meso
+37,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,5.0,4.64093509316614,meso
+37,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.0,3.2554387008040067,meso
+37,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),56.0,51.38195558174827,meso
+40,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),16028.73323,10443.82721924851,meso
+40,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),3657.0,2639.830428761841,meso
+40,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,4.2,4.597419707515357,meso
+40,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.0,-0.06751769177672173,meso
+40,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),77.0,59.76242048926505,meso
+61,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),1396.90205,2220.980943642868,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),480.65,-97.44209375060609,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,2.8,3.57315048353801,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),30.5,22.860662793614967,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),0.0,9.418559643084588,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),6948.10114,6433.235512724081,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),3752.3,2198.868280598827,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.4,4.045983133638122,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.0,1.84219744704256,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),64.98703,52.488023308984644,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),3998.5067,5484.655938628097,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),2281.0,1629.8319444786357,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.6,3.912173841299074,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),3.1,6.599584033218905,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),42.92143,40.699844034130216,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),3914.65109,4525.514951923734,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),638.7,-139.9338103508569,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.0,3.2310618814017733,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),28.9,31.641924880324627,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),0.0,-3.7393157451270866,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),1392.26236,4922.771337892912,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),2063.2,1016.3116607510011,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,4.3,4.62174589894822,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.0,6.304348639815351,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),46.6843,42.89644209601442,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),343.28913,4041.067309213397,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),345.9,468.43891428030497,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,4.1,4.4840542559216665,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),13.0,11.343805292432124,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),22.00669,31.51501723743626,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),6717.56492,6450.876295427242,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),2002.55,1462.6107371567625,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,4.3,4.592415518807995,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.0,4.599498856790158,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),40.28976,46.974883349694224,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),31415.18742,10364.665397404468,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),3220.0,2624.5658121422766,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.0,4.532527480085246,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),0.3,0.11911410453756055,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),47.89898,58.235986480846655,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),2832.45525,6717.175392301224,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),1525.15,-190.47626794383996,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,5.0,3.7709148958224135,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),5.2,30.920816782371432,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),28.88328,-1.9124165486268012,HTE
+92,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),3642.575,7467.498838957365,meso
+92,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),410.25,739.537192128475,meso
+92,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,3.7,4.138424181603164,meso
+92,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),17.4,16.90580532607419,meso
+92,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),21.43,20.03914037926136,meso
+93,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),7287.5885,9288.812989463486,meso
+93,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),3549.35,3469.2996942905966,meso
+93,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,4.0,3.3874656176280435,meso
+93,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),1.2,-0.6770679185006063,meso
+93,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),46.56,58.16860369523129,meso
+97,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),8426.946146,7333.409415500535,meso
+97,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),846.9,1426.0268959669836,meso
+97,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,5.4,3.5845330829284476,meso
+97,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),17.5,14.484985588413426,meso
+97,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),23.76047782,24.71078581014585,meso
+105,Combined__AllMaterials_5Output,PLSRegression,1,2,Activity (kg mol-1 h-1),5752.745543,5744.595318482064,meso
+105,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Mw (kDa),1314.7,1697.1693831035195,meso
+105,Combined__AllMaterials_5Output,PLSRegression,1,2,GPC Ð,7.4,3.9736938027242026,meso
+105,Combined__AllMaterials_5Output,PLSRegression,1,2,GPCIR Incorporation (wt%),8.0,6.245883399937,meso
+105,Combined__AllMaterials_5Output,PLSRegression,1,2,DSC α (%),27.11,42.714737241418725,meso
+5,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),8003.54582,3924.524847834041,bench
+5,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),661.0,1617.6114394307378,bench
+5,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,4.2,3.220318359037547,bench
+5,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),9.1,11.75988448720686,bench
+5,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),17.0,35.34121303585697,bench
+7,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),7741.53368,4649.264422736593,bench
+7,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),1273.0,1865.5982455924764,bench
+7,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,4.9,3.8809395125082653,bench
+7,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),5.3,5.556863573716472,bench
+7,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),39.0,47.451919305417306,bench
+17,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),8025.85876,4688.278452526105,bench
+17,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),777.0,1269.2262149736537,bench
+17,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,5.6,4.366439744245773,bench
+17,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),4.9,7.773591055372329,bench
+17,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),39.0,42.93962708993529,bench
+18,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),5203.95582,4018.7906827240104,bench
+18,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),176.0,741.8727547623273,bench
+18,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,3.6,3.943967803602257,bench
+18,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),17.4,14.978559060310488,bench
+18,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),33.0,28.860480316193435,bench
+25,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),5668.47182,5469.428360719632,bench
+25,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),3278.0,3051.715886999068,bench
+25,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,3.8,3.879123125575948,bench
+25,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.0,-4.375798844271996,bench
+25,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),67.0,67.89264401468816,bench
+26,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),7036.82088,5479.23957927379,bench
+26,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),3095.0,2761.2275971409013,bench
+26,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,4.5,4.112035791720173,bench
+26,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.0,-3.280801415838292,bench
+26,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),68.0,65.64610451413986,bench
+34,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),1450.7846,4583.351195200484,meso
+34,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),1791.0,1391.1439096424822,meso
+34,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,5.3,5.183662247385625,meso
+34,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.0,0.32223828244348596,meso
+34,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),78.0,53.69500695722242,meso
+35,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),3333.17156,7425.286263414284,meso
+35,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),3954.0,3134.0818437365488,meso
+35,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,3.2,3.983717357244874,meso
+35,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.0,-4.350622878507149,meso
+35,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),67.0,65.52539696260418,meso
+43,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),1360.97264,3790.7824095779897,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),1818.75,1833.6780920173198,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,3.8,3.35691266949571,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),2.1,7.022272171764049,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),49.29717,40.12835446055398,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),5413.59907,8842.946357043355,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),4259.65,3214.2232289536287,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,2.3,3.478295782789539,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.0,-0.7769485549479036,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),65.89829,59.65054232384571,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),3361.66635,7603.240967206468,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),3106.45,2669.524782887175,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,2.9,3.2591286548401563,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.4,4.206708690080754,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),53.97495,47.20816283822123,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),9053.40913,11473.587144392075,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),4446.95,3713.0879456236985,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,2.3,3.277375292618398,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.0,-0.9808765545257252,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),66.86833,62.356680882368366,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),2093.56072,2997.9934746257045,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),650.05,383.19267229611023,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,3.0,3.288451447309173,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),24.7,21.154351132119324,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),13.66195,10.39521321326789,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),16638.29137,8950.037144847633,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),3952.7,2634.2886732866605,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,2.2,3.948715603317907,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.0,1.4676713147892162,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),60.17543,55.105171721060074,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),8947.826,7733.4244450380065,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),2839.35,2097.4803876741175,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,3.3,3.7302716476096807,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),1.1,6.3966576204945165,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),49.87795,42.8194437174784,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),24764.0565,11624.431234142725,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),4219.15,3140.4143371439795,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,2.7,3.744450599354538,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),0.2,1.2674447323443,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),41.67133,57.835035527658164,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),1643.86726,5592.628985785134,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),461.05,1051.2878511064528,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,5.2,4.342294248573345,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),6.9,9.438801394005365,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),29.63061,35.243475148419584,HTE
+96,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),5101.993764,6778.247771001277,meso
+96,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),1778.25,2049.4834110868082,meso
+96,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,4.4,3.2021320220756877,meso
+96,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),3.4,11.374918843129752,meso
+96,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),38.52354949,30.80902280917178,meso
+99,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),7772.3065,4786.292800272008,meso
+99,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),641.875,1312.5689159521212,meso
+99,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,4.8,3.4215322005503883,meso
+99,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),20.5,19.799225105819676,meso
+99,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),4.970750853,19.164678825745295,meso
+101,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),9518.415983,6364.962520570885,meso
+101,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),1585.35,1748.9977833317091,meso
+101,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,6.0,3.964632826869093,meso
+101,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),6.5,7.352232398688795,meso
+101,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),25.88,38.923509028170784,meso
+103,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),6481.248227,7308.336342572979,meso
+103,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),2236.0,2796.107765041621,meso
+103,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,3.6,3.6711814746651825,meso
+103,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),2.3,0.6441412450480826,meso
+103,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),34.9,54.016799877828944,meso
+104,Combined__AllMaterials_5Output,PLSRegression,1,3,Activity (kg mol-1 h-1),10253.96098,2962.0886465063936,meso
+104,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Mw (kDa),335.2,265.38277418411076,meso
+104,Combined__AllMaterials_5Output,PLSRegression,1,3,GPC Ð,3.3,3.8455731906799877,meso
+104,Combined__AllMaterials_5Output,PLSRegression,1,3,GPCIR Incorporation (wt%),33.2,24.494753704346074,meso
+104,Combined__AllMaterials_5Output,PLSRegression,1,3,DSC α (%),7.66,9.895889570314786,meso
+16,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),6987.26772,5097.878573929831,bench
+16,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),1057.0,1545.0784762171932,bench
+16,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,5.0,4.6627534858858875,bench
+16,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),2.9,4.630027960273285,bench
+16,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),42.0,49.08685315985308,bench
+20,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),4508.88744,4697.8512535533755,bench
+20,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),181.0,963.8220166699737,bench
+20,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.7,4.71781254390855,bench
+20,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),5.8,9.322442068007689,bench
+20,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),42.0,39.75009686430868,bench
+21,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),6954.90666,3926.4953486034306,bench
+21,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),145.0,428.0465462797322,bench
+21,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.2,4.345863241642007,bench
+21,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),3.4,16.121970570898426,bench
+21,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),20.0,26.349036336208478,bench
+23,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),3337.83546,4749.807524041946,bench
+23,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),153.0,674.9626536206843,bench
+23,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,4.1,4.974133812998112,bench
+23,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),11.0,10.45873628013978,bench
+23,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),36.0,37.723032681884,bench
+27,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),7228.5655,5509.258700225753,bench
+27,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),3193.0,2424.934960386884,bench
+27,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,4.4,4.374152677603513,bench
+27,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),0.0,-1.304618165491794,bench
+27,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),65.0,60.89621459720283,bench
+30,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),4899.67504,5634.552684026581,bench
+30,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),1435.0,1572.1913150194355,bench
+30,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,6.6,5.121099155079089,bench
+30,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),0.0,2.0882129353662435,bench
+30,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),77.0,54.78579067373632,bench
+33,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),3459.59114,4643.410801692975,meso
+33,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),1442.0,1986.6231409738589,meso
+33,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,5.6,4.993347076787305,meso
+33,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),0.0,-1.958428203040075,meso
+33,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),66.0,59.421607949298775,meso
+41,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),4038.039,12702.853122156608,meso
+41,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),2266.0,2669.801047027752,meso
+41,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,7.2,4.6451151794931755,meso
+41,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),0.0,0.21716882365290502,meso
+41,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),79.0,57.26559681413014,meso
+42,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),1774.91,5137.896701202375,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),3588.45,2445.084889242405,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.2,3.7610151607213997,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),0.2,0.6399202958935177,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),67.27281,53.944949458720814,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),1624.77071,3285.5852344905193,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),977.85,1255.9492885186883,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.3,3.014067118710366,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),12.9,14.802919131864378,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),40.29577,24.980014796463657,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),4888.77824,7383.940794694739,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),4189.05,2879.2593729839887,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,2.6,3.439140096059406,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),0.0,0.34304495932892465,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),63.02491,54.895917776409064,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),2735.81507,7455.182565358073,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),2751.0,2221.632990415076,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.2,2.8853819716711806,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),1.0,9.759967660952498,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),40.60276,33.213975313748065,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),4430.62788,10395.354916431246,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),3075.8,2826.454990851983,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,2.8,2.5462206044636564,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),0.5,8.602586926582456,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),50.85826,35.8747189115163,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),6196.10733,6380.140949141692,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),995.75,1056.461238728029,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.1,2.968618258241595,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),20.1,25.80753195220155,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),6.89686,8.40031882738619,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),2562.6184,5184.605126038103,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),1462.05,1173.356079880582,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.6,3.5862648629388727,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),8.2,13.38031253340954,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),35.20474,26.654349882675227,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),7213.69652,7695.739500667699,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),2143.9,1704.149799488043,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.6,3.352568455351072,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),4.2,11.853366288129218,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),42.70812,29.552653686405044,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),1417.02035,3766.693983814283,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),314.45,-206.1346006161482,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.5,3.878314726449916,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),23.4,24.30098495945804,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),0.0,5.83672550427158,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),2123.41227,7930.240123237222,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),654.4,1167.1338397787856,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.6,3.835886301738268,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),8.5,14.02426335196173,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),33.32358,25.739214695912125,HTE
+91,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),8746.303,10978.407834988233,meso
+91,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),2322.0,2885.8731805420184,meso
+91,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,4.2,3.840467032828144,meso
+91,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),3.6,1.590260764141508,meso
+91,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),56.06,51.63710204733311,meso
+95,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),7367.39,9488.066763572713,meso
+95,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),2261.5,2859.3554526882094,meso
+95,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,4.0,3.332431416123629,meso
+95,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),2.7,3.865216419089375,meso
+95,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),38.24914676,45.14736575463589,meso
+109,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),3923.180801,2889.6860635708113,meso
+109,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),155.3,824.4749462793291,meso
+109,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,2.8,4.220286750212194,meso
+109,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),20.5,12.194812833185477,meso
+109,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),22.33,30.681567462636963,meso
+110,Combined__AllMaterials_5Output,PLSRegression,1,4,Activity (kg mol-1 h-1),4637.078,1610.913783731975,meso
+110,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Mw (kDa),341.2,470.9645274641655,meso
+110,Combined__AllMaterials_5Output,PLSRegression,1,4,GPC Ð,3.8,3.0966767397059582,meso
+110,Combined__AllMaterials_5Output,PLSRegression,1,4,GPCIR Incorporation (wt%),21.3,22.594143151354707,meso
+110,Combined__AllMaterials_5Output,PLSRegression,1,4,DSC α (%),11.93,11.896873218716522,meso
+1,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),4391.24704,4181.667549938737,bench
+1,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),1497.0,2418.2244800541093,bench
+1,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.8,3.447814030074303,bench
+1,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),3.1,3.506048870248195,bench
+1,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),44.0,49.0702042528839,bench
+3,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),4859.8091,4532.602111954433,bench
+3,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),1971.0,2446.656109514843,bench
+3,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.5,3.9027738329303103,bench
+3,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),0.0,0.6612489579068637,bench
+3,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),48.0,55.23144690696908,bench
+6,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),7014.3723,4652.423829665929,bench
+6,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),1674.0,2151.2631660812663,bench
+6,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,4.0,4.163136055883432,bench
+6,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),0.7,1.7175532977888075,bench
+6,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),48.0,53.79139933890937,bench
+11,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),5079.82428,4170.647248742115,bench
+11,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),182.0,953.2091667780736,bench
+11,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.1,3.8109113142571056,bench
+11,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),15.3,14.082240259283719,bench
+11,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),22.0,30.526951695490954,bench
+15,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),5179.984,6214.440208671187,bench
+15,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),169.0,-1611.9879165746659,bench
+15,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,2.5,-2.96650699995098,bench
+15,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),66.6,82.61126503286035,bench
+15,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),0.0,-70.36592212505384,bench
+19,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),7066.93736,5016.609476460317,bench
+19,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),874.0,1236.0923677194423,bench
+19,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,4.7,4.970521771652477,bench
+19,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),4.9,4.9856476817412325,bench
+19,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),45.0,49.33286336566459,bench
+32,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),3003.52851,3245.3820013873847,meso
+32,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),3336.0,2177.103369427414,meso
+32,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.1,4.8932346518304275,meso
+32,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),0.0,-2.440853947776457,meso
+32,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),68.0,58.62691651113211,meso
+36,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),8546.97913,6331.231295199933,meso
+36,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),3897.0,2183.7614403367456,meso
+36,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,2.6,4.816733147318937,meso
+36,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),0.0,-0.19862017952563704,meso
+36,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),64.0,54.32407467929363,meso
+38,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),6481.37345,9330.587931354914,meso
+38,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),4061.0,3470.380680793465,meso
+38,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,2.9,3.6566158510398465,meso
+38,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),0.0,-2.433609786356845,meso
+38,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),79.0,55.928595440787745,meso
+39,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),12597.18302,9701.414403167333,meso
+39,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),2858.0,2898.5284638709472,meso
+39,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,2.9,4.15243394821006,meso
+39,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),0.0,-0.25729946859542707,meso
+39,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),78.0,52.89280373638371,meso
+45,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),1223.40346,3690.64710680042,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),587.1,611.9145111311665,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,2.7,2.2245703371763033,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),29.2,26.416188371609426,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),6.96522,6.188339851098949,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),4195.13414,4812.37594121042,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),918.7,1391.778903700653,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.4,3.035492108335864,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),20.2,16.996870902188185,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),16.77389,23.27353551954355,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),2604.93449,6680.203396279897,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),1665.4,1968.9893537997536,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,4.1,3.0104433258938696,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),5.8,13.83167818644002,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),23.31157,28.333156977999884,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),1387.60532,4550.483713421072,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),571.35,1023.8245705390921,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.5,3.544042499082553,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),17.9,15.000097488520382,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),25.61836,28.444770158804538,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),13159.31736,10480.347617500802,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),485.35,2691.120448504983,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.4,3.140782702667952,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),19.4,7.8419598385168365,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),13.44253,39.152482939856704,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),551.09584,4817.322633880904,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),280.4,419.9355404373466,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.1,4.080160364326918,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),20.9,17.12837595367221,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),3.67242,25.58604332729837,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),1160.21863,6406.870124658082,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),304.25,1029.7914168172265,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.7,4.268709375585898,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),12.4,12.42932729443424,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),25.26597,33.69730692294673,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),4222.63989,9140.2051247542,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),1569.45,2016.8332926552039,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,4.7,4.015092160031043,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),1.4,6.68623357364299,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),29.8828,43.80102463477643,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),1905.75042,7464.699791965901,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),400.6,850.0429423989206,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,3.0,4.003682323814217,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),18.0,17.857218227735224,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),15.24253,22.99575555956464,HTE
+100,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),9514.719978,7022.44499252788,meso
+100,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),1443.5,1307.465862459754,meso
+100,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,5.8,5.136019970076292,meso
+100,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),1.0,6.512220127505034,meso
+100,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),36.28737201,41.77608555629657,meso
+107,Combined__AllMaterials_5Output,PLSRegression,1,5,Activity (kg mol-1 h-1),3525.81752,4404.165081873982,meso
+107,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Mw (kDa),134.5,346.45241262895956,meso
+107,Combined__AllMaterials_5Output,PLSRegression,1,5,GPC Ð,2.9,5.360051001601439,meso
+107,Combined__AllMaterials_5Output,PLSRegression,1,5,GPCIR Incorporation (wt%),23.7,12.251721226352485,meso
+107,Combined__AllMaterials_5Output,PLSRegression,1,5,DSC α (%),22.97,31.63672820079546,meso
+2,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),7648.5775,3675.23938607852,bench
+2,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),826.0,1906.8411411645875,bench
+2,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.4,2.9748836806595405,bench
+2,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),11.1,9.973806803043155,bench
+2,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),41.0,36.68961980043279,bench
+7,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),7741.53368,4619.140278635618,bench
+7,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),1273.0,1821.4988003345702,bench
+7,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,4.9,3.909205351597804,bench
+7,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),5.3,5.816765687757007,bench
+7,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),39.0,46.19829924407045,bench
+18,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),5203.95582,3767.190117917127,bench
+18,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),176.0,736.3674729668941,bench
+18,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.6,4.066716746439988,bench
+18,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),17.4,14.158496530010671,bench
+18,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),33.0,28.975844553278478,bench
+19,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),7066.93736,5145.319044570163,bench
+19,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),874.0,1168.1257109170242,bench
+19,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,4.7,4.96274358938782,bench
+19,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),4.9,5.952654559049814,bench
+19,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),45.0,47.108325130493675,bench
+24,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),3837.11632,3802.5435025764073,bench
+24,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),123.0,119.78499873585201,bench
+24,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.2,4.63977332245684,bench
+24,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),18.6,16.368382568324293,bench
+24,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),22.0,24.88409434677326,bench
+27,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),7228.5655,5690.387244496994,bench
+27,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),3193.0,2373.8863784290725,bench
+27,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,4.4,4.3438680540734405,bench
+27,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),0.0,-0.7352301594587303,bench
+27,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),65.0,61.066321607298775,bench
+30,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),4899.67504,5687.8724167695245,bench
+30,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),1435.0,1445.8599166422885,bench
+30,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,6.6,5.185484441033387,bench
+30,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),0.0,2.6767917930762115,bench
+30,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),77.0,54.62898014769863,bench
+35,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),3333.17156,7578.168080972143,meso
+35,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),3954.0,3048.089667009951,meso
+35,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.2,4.278956244338751,meso
+35,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),0.0,-4.613687296182917,meso
+35,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),67.0,66.2734577401628,meso
+36,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),8546.97913,7644.227115905051,meso
+36,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),3897.0,2457.8613884247343,meso
+36,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,2.6,4.817914197678971,meso
+36,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),0.0,-2.4082629782723703,meso
+36,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),64.0,62.1211191374567,meso
+45,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),1223.40346,1776.285276675464,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),587.1,586.15256440243,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,2.7,2.162358268869091,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),29.2,24.750309826757984,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),6.96522,3.616011293481982,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),5413.59907,9433.943291949794,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),4259.65,3475.163772094217,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,2.3,3.0483046827538285,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),0.0,-1.2228658220087993,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),65.89829,58.472454150055015,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),2604.93449,5224.138931145807,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),1665.4,1520.4514756354174,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,4.1,2.650121045926613,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),5.8,16.527580016705596,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),23.31157,17.721979401520866,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),2093.56072,3232.7314437144887,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),650.05,424.99897013345753,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.0,3.223550717562947,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),24.7,21.18011640557718,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),13.66195,9.033446993828367,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),8947.826,8239.382150498936,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),2839.35,2320.1530048559034,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.3,3.42691244940686,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),1.1,5.842853287946875,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),49.87795,42.00144600688089,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),7213.69652,7096.74526659575,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),2143.9,1798.0074673403324,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.6,3.3047646070880528,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),4.2,10.494106178943243,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),42.70812,30.94499135643097,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),13159.31736,9805.806912872697,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),485.35,2461.4105906625905,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.4,3.0355329543807263,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),19.4,8.640667534576432,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),13.44253,35.336404517206645,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),6717.56492,7171.758273085925,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),2002.55,1702.8673460212242,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,4.3,4.448779262098856,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),0.0,4.429750844437179,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),40.28976,47.06822980874827,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),1160.21863,4895.790699628335,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),304.25,640.0670233221829,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,3.7,4.03505842575123,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),12.4,14.607959443456755,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),25.26597,22.84241748871431,HTE
+91,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),8746.303,10143.17114991169,meso
+91,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),2322.0,2802.0219050148803,meso
+91,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,4.2,4.218112922264626,meso
+91,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),3.6,0.3503842599931488,meso
+91,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),56.06,55.04833721907674,meso
+93,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),7287.5885,9987.8544522027,meso
+93,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),3549.35,3368.202495793521,meso
+93,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,4.0,3.688712886298828,meso
+93,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),1.2,-1.7662452508248752,meso
+93,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),46.56,58.9778363041712,meso
+98,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),8225.55078,5787.7597186528155,meso
+98,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),633.7,509.5927472539422,meso
+98,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,4.3,4.387426631869747,meso
+98,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),14.5,23.73947744211368,meso
+98,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),16.49225256,14.120004262276964,meso
+106,Combined__AllMaterials_5Output,PLSRegression,2,1,Activity (kg mol-1 h-1),5695.582164,4896.777926782788,meso
+106,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Mw (kDa),183.1,258.1457407921421,meso
+106,Combined__AllMaterials_5Output,PLSRegression,2,1,GPC Ð,2.9,4.798955808790305,meso
+106,Combined__AllMaterials_5Output,PLSRegression,2,1,GPCIR Incorporation (wt%),30.4,16.61624868094736,meso
+106,Combined__AllMaterials_5Output,PLSRegression,2,1,DSC α (%),14.92,19.760046471412625,meso
+0,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),4570.89886,6054.959249695297,bench
+0,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),2016.0,2910.1721822389227,bench
+0,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,3.3,3.6844813633099913,bench
+0,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),0.0,-0.45889695564099675,bench
+0,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),47.0,61.99422019398636,bench
+4,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),4490.86564,5636.777072563602,bench
+4,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),1512.0,2287.6587764940987,bench
+4,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,4.0,3.6718033763008586,bench
+4,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),4.9,4.454313614839966,bench
+4,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),42.0,52.08154302015477,bench
+9,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),6776.85226,6027.518334046106,bench
+9,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),1511.0,1940.4002821160118,bench
+9,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,4.4,4.333078952678887,bench
+9,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),1.9,2.7075534487245374,bench
+9,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),33.0,56.958971654904374,bench
+10,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),8436.06504,5633.600159371264,bench
+10,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),1036.0,1640.083719533417,bench
+10,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,5.0,4.107024585225026,bench
+10,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),5.0,6.554952363590998,bench
+10,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),20.0,48.77732785695669,bench
+15,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),5179.984,25275.77028226514,bench
+15,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),169.0,-318.761740347614,bench
+15,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,2.5,0.3132398422528122,bench
+15,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),66.6,72.28076242917564,bench
+15,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),0.0,-0.942345097947161,bench
+16,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),6987.26772,6014.666228702848,bench
+16,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),1057.0,1606.6371836204012,bench
+16,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,5.0,4.556283037941173,bench
+16,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),2.9,3.7966356001888535,bench
+16,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),42.0,55.22184823730825,bench
+22,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),3214.76642,5983.658253141235,bench
+22,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),320.0,923.4150252131518,bench
+22,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,7.8,5.013188371624921,bench
+22,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),5.3,6.024791988170131,bench
+22,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),39.0,51.66076716746291,bench
+37,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),5783.25284,6928.944273811677,meso
+37,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),2965.0,1745.1744704405198,meso
+37,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,5.0,4.800178080793509,meso
+37,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),0.0,1.6680927757025419,meso
+37,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),56.0,53.76215841152116,meso
+38,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),6481.37345,11423.429367048015,meso
+38,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),4061.0,3878.0407538202535,meso
+38,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,2.9,3.4431262435418404,meso
+38,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),0.0,-3.5488061171583247,meso
+38,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),79.0,64.39060234367733,meso
+42,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),1774.91,4537.376160074517,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),3588.45,2534.0362944487897,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,3.2,3.9664649250776525,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),0.2,-0.5394314424317113,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),67.27281,57.27883795041859,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),1360.97264,3608.04621950247,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),1818.75,1916.126469341024,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,3.8,3.5291894877710335,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),2.1,7.125587992171584,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),49.29717,40.626189694754665,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),1624.77071,2943.7954200586782,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),977.85,1344.7436951154525,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,3.3,3.1043754440388684,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),12.9,14.57066557644379,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),40.29577,25.25812638666273,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),4430.62788,9590.37293550525,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),3075.8,3023.176797594618,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,2.8,2.9212866876401593,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),0.5,6.650991477432499,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),50.85826,40.458559518563746,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),3256.53912,4501.867700823285,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),3023.45,1878.3241930844292,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,3.1,4.402831268575551,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),0.8,1.6157743616775626,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),63.58942,53.81013151063148,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),2031.23121,3606.3569259832425,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),1305.4,1268.7695988091596,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,4.0,3.964201381614404,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),7.1,9.226730615625225,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),37.09529,37.32084509159786,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),24764.0565,13105.355338999125,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),4219.15,3424.5214039525235,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,2.7,3.440737307580536,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),0.2,0.3503629622322322,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),41.67133,59.42688798360049,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),1392.26236,4460.998232645283,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),2063.2,1202.1067764768618,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,4.3,4.85312531738348,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),0.0,3.8349015969860556,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),46.6843,50.233909436194836,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),343.28913,3595.4760511762643,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),345.9,599.9610468064229,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,4.1,4.413294394292317,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),13.0,11.397918207659439,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),22.00669,33.889481460148,HTE
+95,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),7367.39,8069.306726820416,meso
+95,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),2261.5,2850.6835352816784,meso
+95,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,4.0,3.3320508449610804,meso
+95,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),2.7,4.9394003661248815,meso
+95,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),38.24914676,41.98039353774943,meso
+97,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),8426.946146,6091.285419666196,meso
+97,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),846.9,1478.579823473723,meso
+97,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,5.4,3.736074412702238,meso
+97,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),17.5,13.59281965806195,meso
+97,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),23.76047782,23.731222460494926,meso
+103,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),6481.248227,6542.868292548131,meso
+103,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),2236.0,2751.444331157506,meso
+103,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,3.6,3.665876963002138,meso
+103,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),2.3,1.9061484890003673,meso
+103,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),34.9,49.15619418120005,meso
+104,Combined__AllMaterials_5Output,PLSRegression,2,2,Activity (kg mol-1 h-1),10253.96098,2654.1365561449625,meso
+104,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Mw (kDa),335.2,48.14550595400465,meso
+104,Combined__AllMaterials_5Output,PLSRegression,2,2,GPC Ð,3.3,4.018926822189725,meso
+104,Combined__AllMaterials_5Output,PLSRegression,2,2,GPCIR Incorporation (wt%),33.2,25.22672754187436,meso
+104,Combined__AllMaterials_5Output,PLSRegression,2,2,DSC α (%),7.66,6.919526895522878,meso
+1,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),4391.24704,4564.651771900098,bench
+1,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),1497.0,2328.55346808353,bench
+1,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.8,3.5520546549347127,bench
+1,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),3.1,3.3424096631918996,bench
+1,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),44.0,49.73901960966609,bench
+5,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),8003.54582,3405.1292903941107,bench
+5,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),661.0,1509.8427377009496,bench
+5,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,4.2,3.4580801688841323,bench
+5,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),9.1,10.595141408108743,bench
+5,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),17.0,35.57319264772278,bench
+14,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),6087.91234,694.4562913611453,bench
+14,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),161.0,-778.8942272425752,bench
+14,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,2.7,2.4622962794161376,bench
+14,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),46.5,42.75435164204896,bench
+14,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),0.0,-12.208139241675482,bench
+21,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),6954.90666,3554.723993128017,bench
+21,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),145.0,339.6148576621722,bench
+21,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.2,4.602397630762842,bench
+21,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),3.4,14.485737308733716,bench
+21,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),20.0,29.158153857887996,bench
+26,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),7036.82088,5985.81752741425,bench
+26,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),3095.0,2644.97080049778,bench
+26,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,4.5,4.228473757615946,bench
+26,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),0.0,-2.322389277292169,bench
+26,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),68.0,62.103329397491194,bench
+29,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),6734.7678,6039.375851501266,bench
+29,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),2011.0,1741.5376626784912,bench
+29,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,5.6,5.088151521594948,bench
+29,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),0.0,0.7521694689329461,bench
+29,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),69.0,56.826486088819536,bench
+32,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),3003.52851,5450.943695876683,meso
+32,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),3336.0,2374.6386752045564,meso
+32,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.1,4.301027997472623,meso
+32,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),0.0,-1.7775710145432182,meso
+32,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),68.0,57.35076359226889,meso
+33,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),3459.59114,5486.596947463541,meso
+33,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),1442.0,1777.0199949572211,meso
+33,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,5.6,4.869515635387417,meso
+33,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),0.0,0.25768272063600683,meso
+33,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),66.0,53.85802511194301,meso
+34,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),1450.7846,5522.459390268342,meso
+34,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),1791.0,1160.7210015144572,meso
+34,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,5.3,5.456526758920375,meso
+34,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),0.0,2.3507448383653147,meso
+34,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),78.0,50.26465839646291,meso
+39,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),12597.18302,11529.151850640887,meso
+39,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),2858.0,3596.4430675341805,meso
+39,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,2.9,4.321930993213368,meso
+39,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),0.0,-4.643210363829512,meso
+39,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),78.0,66.23635406850684,meso
+48,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),2947.44653,1447.9828707940378,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),727.1,-240.41872631961337,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,2.8,2.809892332414563,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),35.1,33.462908009922195,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),0.0,-6.802354537304318,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),2735.81507,6308.335898730928,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),2751.0,2401.383701189265,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.2,2.889314635301539,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),1.0,8.300781531554073,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),40.60276,36.25958496578857,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),9053.40913,11251.578748073964,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),4446.95,4377.970708084077,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,2.3,2.8670399670462814,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),0.0,-3.351618006513,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),66.86833,64.92157965729234,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),3914.65109,3849.3876693676543,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),638.7,-211.69875267687348,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.0,3.7549022751829413,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),28.9,29.9506253648223,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),0.0,-1.3120556641225178,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),5450.3994,8434.170030212823,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),635.3,327.551145603687,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,2.9,4.870477068519301,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),31.3,32.216132178478475,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),18.90147,10.185265324674372,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),551.09584,2599.8651060403495,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),280.4,191.90378385227405,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.1,3.8128613346869042,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),20.9,18.487358582604458,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),3.67242,19.109763672938442,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),17824.48171,9090.752502458761,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),3231.95,2499.6424745322097,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.2,4.170622903500797,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),0.2,2.8147656857702446,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),44.63276,52.82875964495385,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),1905.75042,5005.437258397743,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),400.6,354.482893807746,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.0,3.9839947439612375,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),18.0,19.856008792938837,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),15.24253,13.472651508742558,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),13850.83445,10251.24460344689,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),219.1,2594.2753172651137,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,2.6,3.932947633756325,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),24.6,5.184480676187972,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),7.67355,46.51064491751452,HTE
+107,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),3525.81752,4804.18096622523,meso
+107,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),134.5,514.2318060054056,meso
+107,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,2.9,4.9353850406632045,meso
+107,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),23.7,11.222412707539636,meso
+107,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),22.97,30.098397033002893,meso
+108,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),8660.127416,1778.5828282761304,meso
+108,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),347.4,-386.5155619257198,meso
+108,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,3.0,3.641781986289061,meso
+108,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),27.4,30.340460419194237,meso
+108,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),10.15,-2.009807314781895,meso
+109,Combined__AllMaterials_5Output,PLSRegression,2,3,Activity (kg mol-1 h-1),3923.180801,2946.3870718476633,meso
+109,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Mw (kDa),155.3,664.6345845838017,meso
+109,Combined__AllMaterials_5Output,PLSRegression,2,3,GPC Ð,2.8,4.092892903014395,meso
+109,Combined__AllMaterials_5Output,PLSRegression,2,3,GPCIR Incorporation (wt%),20.5,13.05436121862472,meso
+109,Combined__AllMaterials_5Output,PLSRegression,2,3,DSC α (%),22.33,27.673664133218843,meso
+3,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),4859.8091,4448.317095094779,bench
+3,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),1971.0,2476.3706349161816,bench
+3,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.5,3.801426785237567,bench
+3,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),0.0,1.4599515457823298,bench
+3,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),48.0,56.02985901303535,bench
+8,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),6453.46176,3742.121766724772,bench
+8,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),290.0,1335.8411720583822,bench
+8,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.4,3.49808519951202,bench
+8,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),14.7,11.664480712933674,bench
+8,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),17.0,33.03882510428317,bench
+12,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),4833.99938,3548.3040555911134,bench
+12,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),191.0,552.9641037701988,bench
+12,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.7,3.414329146065085,bench
+12,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),23.5,18.461239237905215,bench
+12,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),24.0,18.888183598106632,bench
+13,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),3883.84958,3237.4585544140423,bench
+13,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),210.0,176.87175993817755,bench
+13,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.0,3.135768218187112,bench
+13,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),29.4,23.694167961024384,bench
+13,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),13.0,9.07436856151628,bench
+28,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),7437.4197,5282.32781745705,bench
+28,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),2618.0,2080.8765487350347,bench
+28,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,5.0,4.4414051062571485,bench
+28,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),0.0,1.0204221867441667,bench
+28,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),78.0,57.62106407126292,bench
+31,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),4359.76936,5973.6918778705885,bench
+31,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),1491.0,993.4319931721025,bench
+31,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,6.5,5.141547113122469,bench
+31,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),0.0,5.203210318346745,bench
+31,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),83.0,48.384315092380895,bench
+40,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),16028.73323,11911.190193334094,meso
+40,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),3657.0,2754.356059675303,meso
+40,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,4.2,4.617286638497674,meso
+40,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),0.0,-0.5817238764936832,meso
+40,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),77.0,60.257308725514825,meso
+60,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),1387.60532,3670.6459515701777,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),571.35,796.060801698432,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.5,3.415836673650309,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),17.9,14.66681104127668,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),25.61836,22.55988725531261,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),6948.10114,7192.293650462792,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),3752.3,2327.2564127874575,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.4,3.8621040786507552,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),0.0,2.237567874792683,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),64.98703,50.857316063577336,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),3998.5067,6150.65293418823,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),2281.0,1733.9801049018251,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.6,3.655752853982292,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),3.1,7.250469390501619,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),42.92143,38.15620753230821,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),2562.6184,5217.443382465636,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),1462.05,1192.5249532152493,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.6,3.476338753203382,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),8.2,12.108630008597434,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),35.20474,26.689925319372186,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),7514.28585,8586.000002912037,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),648.1,1421.3544970880112,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,2.9,2.97213210754896,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),31.7,16.857077968700324,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),17.99962,16.091770565430576,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),579.69903,3426.981090496035,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),196.1,-699.7565898754688,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.1,3.315887671800414,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),36.5,27.71462544002857,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),0.0,-3.6880554252963975,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),1643.86726,6683.083205495171,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),461.05,1032.3040140782814,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,5.2,4.111673955357156,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),6.9,9.959380540009922,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),29.63061,32.17855365802688,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),4222.63989,9158.437631258508,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),1569.45,1551.345155547459,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,4.7,3.8832044614428693,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),1.4,8.852678898726987,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),29.8828,34.25768216192743,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),2123.41227,8139.674725787002,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),654.4,1012.584648564648,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.6,3.756888767988771,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),8.5,13.309667727971584,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),33.32358,23.487545619470623,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),2832.45525,7444.592643392437,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),1525.15,-176.3027794282948,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,5.0,3.5982177465269483,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),5.2,30.984071415058565,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),28.88328,-2.9830151377886125,HTE
+94,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),5712.466,6187.027316751511,meso
+94,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),411.45,-169.34514748168,meso
+94,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,4.6,4.455176699556709,meso
+94,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),27.8,27.327109289447584,meso
+94,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),10.25788396,8.56980763560357,meso
+99,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),7772.3065,4625.627651271954,meso
+99,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),641.875,1046.1937682682403,meso
+99,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,4.8,3.587081182633247,meso
+99,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),20.5,22.875145583160354,meso
+99,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),4.970750853,18.158262422360064,meso
+102,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),5906.313,2803.57121512287,meso
+102,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),165.4,403.95366923072197,meso
+102,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.0,4.058083819260635,meso
+102,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),19.6,16.876662225001894,meso
+102,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),11.9,20.916127477813134,meso
+105,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),5752.745543,5105.858540010834,meso
+105,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),1314.7,1788.4776845136892,meso
+105,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,7.4,4.503609256041034,meso
+105,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),8.0,3.4204943843926685,meso
+105,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),27.11,50.0207613144868,meso
+110,Combined__AllMaterials_5Output,PLSRegression,2,4,Activity (kg mol-1 h-1),4637.078,1468.2073454618967,meso
+110,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Mw (kDa),341.2,723.0867850536026,meso
+110,Combined__AllMaterials_5Output,PLSRegression,2,4,GPC Ð,3.8,3.2087011199632087,meso
+110,Combined__AllMaterials_5Output,PLSRegression,2,4,GPCIR Incorporation (wt%),21.3,19.10437003647314,meso
+110,Combined__AllMaterials_5Output,PLSRegression,2,4,DSC α (%),11.93,18.725549461372168,meso
+6,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),7014.3723,5050.628632500967,bench
+6,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),1674.0,2164.3466086735434,bench
+6,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,4.0,4.3194745693086904,bench
+6,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),0.7,1.473279259964233,bench
+6,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),48.0,56.28589304095998,bench
+11,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),5079.82428,3835.106549845958,bench
+11,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),182.0,1048.2563702483985,bench
+11,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,3.1,3.89734942465983,bench
+11,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),15.3,13.04606729462611,bench
+11,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),22.0,33.088141003621374,bench
+17,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),8025.85876,4563.819046551231,bench
+17,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),777.0,1305.9439480605704,bench
+17,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,5.6,4.51472019232134,bench
+17,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),4.9,7.204074543323957,bench
+17,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),39.0,45.03505095898528,bench
+20,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),4508.88744,4537.685722621233,bench
+20,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),181.0,1018.7016141709684,bench
+20,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,3.7,4.726374782640471,bench
+20,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),5.8,8.286526630475223,bench
+20,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),42.0,43.12895013382832,bench
+23,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),3337.83546,4510.030412780641,bench
+23,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),153.0,726.8342994624189,bench
+23,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,4.1,4.941340154625687,bench
+23,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),11.0,9.386029515481392,bench
+23,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),36.0,41.19017910065446,bench
+25,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),5668.47182,5591.1292649142815,bench
+25,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),3278.0,3031.6523345363594,bench
+25,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,3.8,4.145685183082604,bench
+25,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),0.0,-4.355837970042733,bench
+25,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),67.0,67.97786797390067,bench
+41,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),4038.039,11144.815265980733,meso
+41,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),2266.0,2633.9561244718543,meso
+41,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,7.2,4.29260517507748,meso
+41,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),0.0,1.464215507430449,meso
+41,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),79.0,56.60414150590915,meso
+46,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),4888.77824,6575.993973299811,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),4189.05,2818.0655949115476,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,2.6,3.5530521869417564,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),0.0,0.25027077110493856,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),63.02491,55.48686696866169,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),4195.13414,3240.4490488234183,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),918.7,832.6454359930924,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,3.4,2.9570205643471708,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),20.2,19.52240925701672,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),16.77389,13.61586880703479,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),3361.66635,7631.312803779171,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),3106.45,2748.545550087275,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,2.9,3.056829793845619,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),0.4,4.669875219722601,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),53.97495,45.285083204445485,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),4662.80052,10117.39894896025,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),3475.7,3367.307082068808,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,2.7,2.7001921923560954,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),0.0,3.707137268501217,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),54.77065,48.318438484531505,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),6196.10733,6478.565405752888,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),995.75,1130.1497858078146,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,3.1,3.113794005292575,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),20.1,23.928938073673628,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),6.89686,11.44227971726162,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),1396.90205,1965.5398238080961,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),480.65,-185.2988586795086,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,2.8,2.8007574255107537,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),30.5,28.780209637506353,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),0.0,-0.5579747971951861,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),16638.29137,8753.051599564826,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),3952.7,2795.1452548760835,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,2.2,3.578013426347239,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),0.0,2.0154953479395488,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),60.17543,53.407079750829425,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),1417.02035,3337.003755086388,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),314.45,-218.88956861317638,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,3.5,3.755843413718,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),23.4,23.46587191992025,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),0.0,7.011272247825342,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),31415.18742,11353.698181281794,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),3220.0,2865.397509172267,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,3.0,3.56783821152585,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),0.3,3.612218636652413,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),47.89898,52.00201241277481,HTE
+90,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),7160.254,10026.444498477835,meso
+90,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),1378.1,2342.6759092889124,meso
+90,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,7.8,3.988208806801547,meso
+90,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),5.4,4.804156990580285,meso
+90,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),45.87,47.24151911307258,meso
+92,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),3642.575,7679.586346480331,meso
+92,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),410.25,1035.5065664333583,meso
+92,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,3.7,3.9146191250620914,meso
+92,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),17.4,15.694555624842556,meso
+92,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),21.43,22.787424382180543,meso
+96,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),5101.993764,7434.063810558742,meso
+96,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),1778.25,2056.977306690266,meso
+96,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,4.4,3.1509490139727907,meso
+96,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),3.4,11.691598423410566,meso
+96,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),38.52354949,29.490264604331156,meso
+100,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),9514.719978,7586.077071155862,meso
+100,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),1443.5,1739.209951788148,meso
+100,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,5.8,4.345150326414421,meso
+100,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),1.0,5.697349010963094,meso
+100,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),36.28737201,44.422375038892035,meso
+101,Combined__AllMaterials_5Output,PLSRegression,2,5,Activity (kg mol-1 h-1),9518.415983,6627.598378194632,meso
+101,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Mw (kDa),1585.35,1777.5718244191025,meso
+101,Combined__AllMaterials_5Output,PLSRegression,2,5,GPC Ð,6.0,3.8428018064792946,meso
+101,Combined__AllMaterials_5Output,PLSRegression,2,5,GPCIR Incorporation (wt%),6.5,7.931475474057548,meso
+101,Combined__AllMaterials_5Output,PLSRegression,2,5,DSC α (%),25.88,37.92068410351654,meso
+10,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),8436.06504,4497.602820908584,bench
+10,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),1036.0,1564.2164369606883,bench
+10,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,5.0,4.137054052061185,bench
+10,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),5.0,6.968108412416081,bench
+10,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),20.0,44.79845073131611,bench
+11,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),5079.82428,3884.3787151426654,bench
+11,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),182.0,956.9122280962429,bench
+11,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,3.1,3.819827209848362,bench
+11,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),15.3,14.499114394778982,bench
+11,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),22.0,30.37896404600008,bench
+15,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),5179.984,12176.679835469906,bench
+15,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),169.0,-21.722538846417365,bench
+15,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,2.5,-3.5941018827894027,bench
+15,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),66.6,83.65746550990247,bench
+15,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),0.0,-51.77844977220825,bench
+16,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),6987.26772,4934.447848895368,bench
+16,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),1057.0,1603.378575534591,bench
+16,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,5.0,4.541851686022862,bench
+16,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),2.9,4.128639916715927,bench
+16,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),42.0,50.28998406483036,bench
+19,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),7066.93736,5001.241084266995,bench
+19,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),874.0,1306.8010857639824,bench
+19,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,4.7,4.804320826191442,bench
+19,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),4.9,5.195094359932043,bench
+19,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),45.0,48.11449271092934,bench
+21,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),6954.90666,4052.4830964779485,bench
+21,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),145.0,381.5867155412923,bench
+21,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,3.2,4.33202331527933,bench
+21,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),3.4,16.551913707304273,bench
+21,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),20.0,26.22325098871622,bench
+30,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),4899.67504,5402.44643596939,bench
+30,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),1435.0,1652.452761122284,bench
+30,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,6.6,4.945992584550434,bench
+30,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),0.0,1.2349469135486153,bench
+30,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),77.0,55.992802265602414,bench
+40,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),16028.73323,11063.273220450108,meso
+40,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),3657.0,2446.943073954033,meso
+40,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,4.2,4.289263454192099,meso
+40,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),0.0,1.5226555728671176,meso
+40,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),77.0,48.07317456936801,meso
+41,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),4038.039,11206.988822166088,meso
+41,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),2266.0,2158.266409445335,meso
+41,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,7.2,4.541744899957437,meso
+41,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),0.0,2.621816455268301,meso
+41,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),79.0,45.80866463631526,meso
+42,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),1774.91,5456.41390105319,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),3588.45,2817.7488307437716,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,3.2,3.6843211181442395,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),0.2,-1.5203383362584137,HTE
+42,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),67.27281,61.472283550990724,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),5413.59907,10184.914068887443,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),4259.65,3676.4824632865966,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,2.3,2.839010698077269,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),0.0,-1.4941993033404959,HTE
+50,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),65.89829,59.52236879163091,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),4430.62788,10616.28114379147,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),3075.8,3071.656845211326,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,2.8,2.7095272302633173,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),0.5,6.236870237714646,HTE
+56,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),50.85826,41.086020392822086,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),7213.69652,8192.065190591977,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),2143.9,2012.0834996382255,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,3.6,3.5681305444050384,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),4.2,9.058555584050069,HTE
+68,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),42.70812,36.95651306714812,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),13159.31736,10964.208895339707,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),485.35,2547.9081773218154,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,3.4,3.17080853076415,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),19.4,8.230065117706065,HTE
+71,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),13.44253,37.02843846078921,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),1643.86726,6969.1691712761,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),461.05,1478.1307577753673,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,5.2,4.321870491535185,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),6.9,7.8535223239878515,HTE
+79,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),29.63061,41.07100149275517,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),1160.21863,6045.415906116322,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),304.25,938.7680246933044,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,3.7,4.321611254582297,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),12.4,12.777348812895685,HTE
+80,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),25.26597,31.058940466260687,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),1417.02035,4755.238339853121,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),314.45,115.38711866408858,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,3.5,4.231728858790171,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),23.4,21.25027975919979,HTE
+81,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),0.0,15.162359248072036,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),2123.41227,8476.344691380646,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),654.4,1457.4326069834124,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,3.6,4.058424531184825,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),8.5,11.12024211922838,HTE
+84,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),33.32358,32.76030645295033,HTE
+93,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),7287.5885,9222.199673047648,meso
+93,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),3549.35,2965.637067192726,meso
+93,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,4.0,3.509778342204183,meso
+93,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),1.2,1.3434264996682934,meso
+93,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),46.56,47.63203448053224,meso
+94,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),5712.466,5994.917857233941,meso
+94,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),411.45,-53.646918351925024,meso
+94,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,4.6,4.868455858702445,meso
+94,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),27.8,23.33805687757217,meso
+94,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),10.25788396,9.249357884387067,meso
+106,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),5695.582164,4620.9187846547775,meso
+106,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),183.1,66.5637987250202,meso
+106,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,2.9,5.092008065541736,meso
+106,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),30.4,16.944853053216846,meso
+106,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),14.92,17.79709860859992,meso
+107,Combined__AllMaterials_5Output,PLSRegression,3,1,Activity (kg mol-1 h-1),3525.81752,3791.6257211888633,meso
+107,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Mw (kDa),134.5,356.7017464463247,meso
+107,Combined__AllMaterials_5Output,PLSRegression,3,1,GPC Ð,2.9,5.233797382492709,meso
+107,Combined__AllMaterials_5Output,PLSRegression,3,1,GPCIR Incorporation (wt%),23.7,11.647401473756943,meso
+107,Combined__AllMaterials_5Output,PLSRegression,3,1,DSC α (%),22.97,29.391416804219986,meso
+1,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),4391.24704,3944.5986839802495,bench
+1,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),1497.0,2527.7308530285572,bench
+1,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.8,3.1963457003824165,bench
+1,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),3.1,5.348838623902872,bench
+1,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),44.0,47.631866660380275,bench
+2,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),7648.5775,2935.333007742629,bench
+2,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),826.0,2006.9552765909957,bench
+2,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.4,3.083966413959617,bench
+2,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),11.1,10.6390159083415,bench
+2,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),41.0,36.96164821047267,bench
+4,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),4490.86564,4077.3021990066295,bench
+4,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),1512.0,2204.4025546668768,bench
+4,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,4.0,3.4690304618025634,bench
+4,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),4.9,6.090026674460612,bench
+4,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),42.0,46.05207525227164,bench
+6,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),7014.3723,4772.95841526579,bench
+6,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),1674.0,2155.7022322843986,bench
+6,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,4.0,3.8025056634835397,bench
+6,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),0.7,4.157552254685801,bench
+6,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),48.0,50.1374503118317,bench
+7,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),7741.53368,4210.942128148754,bench
+7,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),1273.0,1875.597164759172,bench
+7,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,4.9,3.7459087579143295,bench
+7,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),5.3,6.846163140243629,bench
+7,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),39.0,44.439658540341,bench
+28,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),7437.4197,5506.707683214496,bench
+28,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),2618.0,2114.148186751312,bench
+28,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,5.0,4.140385646086897,bench
+28,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),0.0,2.2144961210620036,bench
+28,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),78.0,54.42164672431911,bench
+29,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),6734.7678,5632.934243577227,bench
+29,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),2011.0,1769.8490043361899,bench
+29,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,5.6,4.424915680822127,bench
+29,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),0.0,3.038143991462211,bench
+29,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),69.0,52.65273809448827,bench
+47,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),4195.13414,2716.359962291655,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),918.7,1029.1807493246715,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.4,3.0385958790249625,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),20.2,19.190165331501156,HTE
+47,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),16.77389,16.032011058865855,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),3361.66635,7677.241187680942,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),3106.45,2954.383732991171,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,2.9,3.240103888095809,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),0.4,3.270656686720785,HTE
+51,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),53.97495,49.45161537662652,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),2735.81507,6551.4438206084915,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),2751.0,2395.6884292800214,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.2,3.1425843085720615,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),1.0,8.19210630168663,HTE
+52,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),40.60276,38.195354705343995,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),2604.93449,4918.092307012658,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),1665.4,1515.4674508653625,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,4.1,2.964735332941963,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),5.8,16.98710301397793,HTE
+53,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),23.31157,20.18848561691528,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),6196.10733,6309.1103215527955,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),995.75,1093.2611797046393,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.1,2.5612626565544883,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),20.1,29.43571889104181,HTE
+57,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),6.89686,3.5807515598938124,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),6948.10114,6948.943270424499,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),3752.3,2385.0836978581106,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.4,3.982642192417372,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),0.0,1.6172500614330207,HTE
+62,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),64.98703,53.69317570328579,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),551.09584,3081.8581288646387,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),280.4,179.11849244621544,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.1,4.413786374855045,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),20.9,15.250728427534996,HTE
+76,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),3.67242,24.49083951635327,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),4222.63989,8401.818115844926,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),1569.45,1643.735229949515,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,4.7,4.367696340223658,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),1.4,6.254618928854803,HTE
+83,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),29.8828,43.130190671042044,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),1905.75042,5760.638882780136,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),400.6,262.48907073420037,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.0,4.101669252895764,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),18.0,19.493218614048075,HTE
+85,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),15.24253,15.026168908414054,HTE
+90,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),7160.254,11060.782402649831,meso
+90,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),1378.1,2229.095213595105,meso
+90,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,7.8,4.321059429320116,meso
+90,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),5.4,3.877370002422831,meso
+90,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),45.87,49.351748728278395,meso
+96,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),5101.993764,7473.809954638977,meso
+96,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),1778.25,2078.9007333431723,meso
+96,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,4.4,2.926063247112644,meso
+96,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),3.4,14.494627238208237,meso
+96,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),38.52354949,26.208251939483862,meso
+98,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),8225.55078,6816.514448430741,meso
+98,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),633.7,508.66917938029883,meso
+98,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,4.3,3.181114360381315,meso
+98,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),14.5,30.114895455531908,meso
+98,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),16.49225256,2.8105708499520006,meso
+102,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),5906.313,3282.3960314835986,meso
+102,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),165.4,438.8518152171448,meso
+102,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.0,3.6457702395393494,meso
+102,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),19.6,20.0771251439944,meso
+102,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),11.9,14.782764412171673,meso
+109,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),3923.180801,3074.9208540115433,meso
+109,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),155.3,913.5000093879789,meso
+109,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,2.8,3.8817543573518125,meso
+109,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),20.5,13.240502511181253,meso
+109,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),22.33,29.326528075949106,meso
+110,Combined__AllMaterials_5Output,PLSRegression,3,2,Activity (kg mol-1 h-1),4637.078,1344.3406531806877,meso
+110,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Mw (kDa),341.2,740.9296588229361,meso
+110,Combined__AllMaterials_5Output,PLSRegression,3,2,GPC Ð,3.8,3.1106400490167996,meso
+110,Combined__AllMaterials_5Output,PLSRegression,3,2,GPCIR Incorporation (wt%),21.3,21.527615132484875,meso
+110,Combined__AllMaterials_5Output,PLSRegression,3,2,DSC α (%),11.93,15.11745930692599,meso
+8,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),6453.46176,4720.012929700442,bench
+8,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),290.0,1004.0099277350771,bench
+8,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.4,3.9775675040316676,bench
+8,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),14.7,10.549155513874274,bench
+8,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),17.0,33.6264789189753,bench
+14,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),6087.91234,2217.833334327455,bench
+14,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),161.0,-855.5618867237795,bench
+14,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,2.7,3.0498800435562865,bench
+14,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),46.5,37.83332780603128,bench
+14,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),0.0,-7.63359334130547,bench
+17,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),8025.85876,5200.428497574461,bench
+17,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),777.0,925.8091310651516,bench
+17,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,5.6,4.6754871435246645,bench
+17,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),4.9,8.006336567785528,bench
+17,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),39.0,40.84180602436817,bench
+26,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),7036.82088,6581.384668495823,bench
+26,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),3095.0,2383.8849358278967,bench
+26,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,4.5,4.25392392988655,bench
+26,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,-1.1530821171823735,bench
+26,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),68.0,59.752687117076015,bench
+27,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),7228.5655,6425.483768357385,bench
+27,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),3193.0,2091.8504043531975,bench
+27,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,4.4,4.476623353834706,bench
+27,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,0.13059340390350727,bench
+27,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),65.0,57.65015422310087,bench
+31,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),4359.76936,5773.045101958971,bench
+31,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),1491.0,878.4236874072969,bench
+31,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,6.5,5.400345983354094,bench
+31,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,5.467212497740074,bench
+31,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),83.0,48.90310701194757,bench
+32,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),3003.52851,6003.889503972794,meso
+32,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),3336.0,2329.9280221766912,meso
+32,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.1,4.045574973286482,meso
+32,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,-0.28122318045120664,meso
+32,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),68.0,55.808415633255414,meso
+35,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),3333.17156,7735.954400550477,meso
+35,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),3954.0,3021.6833132971924,meso
+35,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.2,4.161190787866709,meso
+35,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,-2.9616950409359912,meso
+35,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),67.0,62.998251875047615,meso
+36,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),8546.97913,7455.263423847084,meso
+36,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),3897.0,2448.377936256984,meso
+36,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,2.6,4.611337087193542,meso
+36,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,-0.4262418552040863,meso
+36,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),64.0,58.90552112101042,meso
+39,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),12597.18302,9911.12099009159,meso
+39,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),2858.0,3277.847230815716,meso
+39,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,2.9,4.874327353717761,meso
+39,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,-4.073540545504585,meso
+39,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),78.0,68.5543880575584,meso
+45,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),1223.40346,952.2543673309528,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),587.1,730.3811910872059,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,2.7,2.2002688148646463,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),29.2,21.788022873180047,HTE
+45,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),6.96522,8.669183647315354,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),2947.44653,2179.2523333070744,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),727.1,75.44076883673915,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,2.8,2.2389527696967972,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),35.1,32.120874657259776,HTE
+48,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),0.0,-7.1825857258682575,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),9053.40913,8247.082681553957,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),4446.95,4229.044260504716,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,2.3,3.524980524508373,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,-4.76659361497221,HTE
+54,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),66.86833,69.15217486111096,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),4662.80052,7571.350665618027,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),3475.7,3592.0004939307573,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,2.7,3.3989660196566986,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.0,-0.3434249221877348,HTE
+55,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),54.77065,56.65572098995407,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),2093.56072,2414.3671595576684,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),650.05,520.000896929505,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.0,3.0485197341459136,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),24.7,20.00125895964401,HTE
+65,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),13.66195,10.64306699990242,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),8947.826,5498.661387726095,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),2839.35,2459.7881284899668,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.3,3.631002190249638,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),1.1,4.831065506029122,HTE
+67,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),49.87795,45.851817462919165,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),24764.0565,8003.486091290049,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),4219.15,3672.4260066333745,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,2.7,3.9767144643682055,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.2,-2.2879802069996416,HTE
+70,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),41.67133,65.21878735668788,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),17824.48171,5914.47094581347,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),3231.95,2494.4546034914074,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.2,4.234496700907149,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.2,2.9774424928968415,HTE
+82,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),44.63276,54.0043415735467,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),31415.18742,7748.3554746882755,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),3220.0,3097.692316343191,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.0,4.4416183777187435,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),0.3,0.27140000477014503,HTE
+86,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),47.89898,61.15063359816372,HTE
+92,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),3642.575,7666.189676204907,meso
+92,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),410.25,646.5012926487839,meso
+92,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.7,4.914240691369462,meso
+92,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),17.4,14.5257020187046,meso
+92,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),21.43,23.857270581626565,meso
+95,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),7367.39,8908.753726136601,meso
+95,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),2261.5,2624.6717325366753,meso
+95,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,4.0,4.180667830373079,meso
+95,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),2.7,2.157536802786046,meso
+95,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),38.24914676,48.698923743228875,meso
+108,Combined__AllMaterials_5Output,PLSRegression,3,3,Activity (kg mol-1 h-1),8660.127416,4219.705720772941,meso
+108,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Mw (kDa),347.4,-260.5697097580289,meso
+108,Combined__AllMaterials_5Output,PLSRegression,3,3,GPC Ð,3.0,3.1383732877332204,meso
+108,Combined__AllMaterials_5Output,PLSRegression,3,3,GPCIR Incorporation (wt%),27.4,30.255237886835133,meso
+108,Combined__AllMaterials_5Output,PLSRegression,3,3,DSC α (%),10.15,-3.247609050762904,meso
+0,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),4570.89886,5535.736035537079,bench
+0,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),2016.0,2666.413169040534,bench
+0,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.3,3.453683968294095,bench
+0,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),0.0,2.5254802730892774,bench
+0,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),47.0,54.21451142552388,bench
+3,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),4859.8091,5544.449368376636,bench
+3,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),1971.0,2368.9808958010944,bench
+3,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.5,3.6797020927845487,bench
+3,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),0.0,3.4842422008548004,bench
+3,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),48.0,52.56631057164728,bench
+9,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),6776.85226,5559.737989292878,bench
+9,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),1511.0,1759.3078518938396,bench
+9,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,4.4,4.142158630383543,bench
+9,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),1.9,5.452167179292699,bench
+9,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),33.0,49.17715873948222,bench
+22,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),3214.76642,5577.786801459156,bench
+22,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),320.0,807.9799843105343,bench
+22,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,7.8,4.861945491206676,bench
+22,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),5.3,8.528480453551339,bench
+22,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),39.0,43.86578541262101,bench
+24,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),3837.11632,4051.7204850607804,bench
+24,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),123.0,71.47583765062495,bench
+24,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.2,4.652393372322537,bench
+24,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),18.6,15.634239991005899,bench
+24,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),22.0,28.30518368189388,bench
+25,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),5668.47182,6173.593229425649,bench
+25,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),3278.0,2958.593679614951,bench
+25,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.8,3.532125146731639,bench
+25,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),0.0,-0.03968680219339937,bench
+25,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),67.0,60.316072558350086,bench
+33,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),3459.59114,5543.229957357929,meso
+33,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),1442.0,1855.1340860699831,meso
+33,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,5.6,4.1361901037845215,meso
+33,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),0.0,3.5380634503806165,meso
+33,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),66.0,50.423687814341555,meso
+43,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),1360.97264,4108.223715210961,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),1818.75,1854.6197219455034,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.8,3.4898593896937338,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),2.1,6.848182186160354,HTE
+43,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),49.29717,40.809887433051266,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),1624.77071,3057.558952610924,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),977.85,1344.2344447266357,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.3,3.3439587416934815,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),12.9,11.808569756947843,HTE
+44,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),40.29577,30.00724509799383,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),4888.77824,6955.722263913258,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),4189.05,2875.342144261018,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,2.6,3.592577371987755,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),0.0,0.06549915277409113,HTE
+46,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),63.02491,56.60882830414294,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),3256.53912,5327.349676825195,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),3023.45,1800.761799437913,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.1,4.10268045895061,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),0.8,3.8654041743266587,HTE
+58,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),63.58942,49.04510657585122,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),2031.23121,4135.833520707882,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),1305.4,1250.1516506337111,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,4.0,3.9535314276888767,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),7.1,8.77683236811553,HTE
+59,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),37.09529,37.52536267289337,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),1396.90205,1690.382071273083,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),480.65,-27.05942555051115,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,2.8,3.562199906988379,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),30.5,22.600757666991086,HTE
+61,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),0.0,10.077457331127292,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),3998.5067,5701.98067348189,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),2281.0,1696.2150881210955,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.6,3.9083340869090395,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),3.1,6.631968733380467,HTE
+63,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),42.92143,41.30793423477528,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),2562.6184,4567.763082344802,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),1462.05,1171.8886680740593,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.6,3.7696150805165516,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),8.2,11.188775408875998,HTE
+64,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),35.20474,30.339846484706353,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),16638.29137,8994.97514712794,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),3952.7,2835.0732602180888,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,2.2,3.999552432048359,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),0.0,-0.1653671207665912,HTE
+66,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),60.17543,58.40082788830867,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),5450.3994,7444.534845570509,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),635.3,554.6214528865454,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,2.9,2.8526932242109053,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),31.3,40.2519447307457,HTE
+73,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),18.90147,-2.473747117798517,HTE
+97,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),8426.946146,7004.482305360805,meso
+97,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),846.9,1502.6563972422741,meso
+97,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,5.4,3.4680132484287336,meso
+97,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),17.5,14.106909593948146,meso
+97,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),23.76047782,24.10611323648279,meso
+99,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),7772.3065,5471.190795071597,meso
+99,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),641.875,1048.6168567386776,meso
+99,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,4.8,2.6286821909633438,meso
+99,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),20.5,27.079727536064155,meso
+99,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),4.970750853,3.6924482480135623,meso
+100,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),9514.719978,7802.318495679738,meso
+100,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),1443.5,1650.0072122291613,meso
+100,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,5.8,4.368559706614847,meso
+100,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),1.0,6.155303438714962,meso
+100,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),36.28737201,43.96490097097422,meso
+101,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),9518.415983,6569.027356316335,meso
+101,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),1585.35,1737.3503845869486,meso
+101,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,6.0,3.7583225410220673,meso
+101,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),6.5,8.57886385542147,meso
+101,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),25.88,36.404488599335025,meso
+104,Combined__AllMaterials_5Output,PLSRegression,3,4,Activity (kg mol-1 h-1),10253.96098,3690.9102972882797,meso
+104,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Mw (kDa),335.2,-55.07423654963054,meso
+104,Combined__AllMaterials_5Output,PLSRegression,3,4,GPC Ð,3.3,3.156646499299197,meso
+104,Combined__AllMaterials_5Output,PLSRegression,3,4,GPCIR Incorporation (wt%),33.2,31.243969471502233,meso
+104,Combined__AllMaterials_5Output,PLSRegression,3,4,DSC α (%),7.66,-3.3554411270503266,meso
+5,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),8003.54582,3764.5234364062694,bench
+5,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),661.0,1708.086870023074,bench
+5,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,4.2,3.528502163886069,bench
+5,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),9.1,9.370271947176814,bench
+5,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),17.0,39.81632899415793,bench
+12,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),4833.99938,3242.7587460342743,bench
+12,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),191.0,666.6508897109906,bench
+12,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,3.7,3.7304209469683838,bench
+12,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),23.5,17.284572155323367,bench
+12,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),24.0,24.851555609975726,bench
+13,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),3883.84958,2564.9742376369645,bench
+13,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),210.0,321.0061932549079,bench
+13,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,3.0,3.4331765588861645,bench
+13,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),29.4,22.581237871505742,bench
+13,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),13.0,15.48306970932228,bench
+18,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),5203.95582,4288.273510921605,bench
+18,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),176.0,742.1447006140293,bench
+18,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,3.6,4.324602978219518,bench
+18,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),17.4,12.950249297323005,bench
+18,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),33.0,33.29977540959088,bench
+20,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),4508.88744,5517.808725257259,bench
+20,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),181.0,863.7814322444486,bench
+20,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,3.7,4.954425371204269,bench
+20,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),5.8,8.397904163557136,bench
+20,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),42.0,42.94740304947638,bench
+23,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),3337.83546,5686.912265846358,bench
+23,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),153.0,520.0515011585383,bench
+23,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,4.1,5.233890066208592,bench
+23,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),11.0,9.682623597706144,bench
+23,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),36.0,40.57868794783401,bench
+34,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),1450.7846,5532.351438114767,meso
+34,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),1791.0,929.447545848911,meso
+34,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,5.3,5.254767487707242,meso
+34,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),0.0,4.209821022415888,meso
+34,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),78.0,46.99411473418141,meso
+37,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),5783.25284,8425.725924641414,meso
+37,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),2965.0,1773.2506539926794,meso
+37,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,5.0,4.958306735122775,meso
+37,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),0.0,1.8135622286575606,meso
+37,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),56.0,52.37981417847009,meso
+38,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),6481.37345,11334.33709532208,meso
+38,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),4061.0,4108.252752567008,meso
+38,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,2.9,3.7148433357462607,meso
+38,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),0.0,-6.861809756605963,meso
+38,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),79.0,70.4857347820695,meso
+60,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),1387.60532,2726.408477396805,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),571.35,873.8328835693541,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,3.5,3.192473036974572,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),17.9,15.938510056362968,HTE
+60,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),25.61836,21.685544013068597,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),3914.65109,4294.090138138989,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),638.7,-58.9505988970011,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,3.0,3.410397232281849,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),28.9,30.23008297678072,HTE
+69,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),0.0,-0.5464026028102893,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),7514.28585,7914.3327843518355,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),648.1,1769.3890029206511,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,2.9,3.2566695662180947,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),31.7,13.969048305017266,HTE
+72,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),17.99962,24.512846064982526,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),1392.26236,5401.729933392102,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),2063.2,1197.3087240239242,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,4.3,4.453883133898814,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),0.0,6.594870279719781,HTE
+74,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),46.6843,42.3707841442284,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),343.28913,4157.098323202753,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),345.9,681.7460742106231,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,4.1,4.086292227124088,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),13.0,12.544053199079412,HTE
+75,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),22.00669,29.292810293603566,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),579.69903,1578.6137661009725,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),196.1,-517.4955172468049,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,3.1,3.1421622199401713,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),36.5,28.895118445237706,HTE
+77,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),0.0,-2.187550733013488,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),6717.56492,7317.4011905505495,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),2002.55,1759.2007980554688,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,4.3,4.241322492046411,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),0.0,5.063360065309,HTE
+78,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),40.28976,45.763818356067524,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),13850.83445,11105.501714495736,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),219.1,2599.2450585650936,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,2.6,3.859541227044788,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),24.6,4.53881922442977,HTE
+87,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),7.67355,46.31247753146576,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),2832.45525,7538.844679549641,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),1525.15,58.19732740391896,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,5.0,4.055016877645935,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),5.2,28.157181390063663,HTE
+88,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),28.88328,4.273349162787241,HTE
+91,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),8746.303,10449.322445371785,meso
+91,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),2322.0,2874.4169045602816,meso
+91,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,4.2,4.138330296963094,meso
+91,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),3.6,0.11215991230919897,meso
+91,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),56.06,54.45717444718358,meso
+103,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),6481.248227,7483.505961781829,meso
+103,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),2236.0,2789.406001266031,meso
+103,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,3.6,3.712196319765957,meso
+103,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),2.3,0.5026011896398614,meso
+103,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),34.9,52.35916129486935,meso
+105,Combined__AllMaterials_5Output,PLSRegression,3,5,Activity (kg mol-1 h-1),5752.745543,5715.737545924237,meso
+105,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Mw (kDa),1314.7,1556.9476842289607,meso
+105,Combined__AllMaterials_5Output,PLSRegression,3,5,GPC Ð,7.4,4.321816080378065,meso
+105,Combined__AllMaterials_5Output,PLSRegression,3,5,GPCIR Incorporation (wt%),8.0,5.273151540099991,meso
+105,Combined__AllMaterials_5Output,PLSRegression,3,5,DSC α (%),27.11,42.79825756891819,meso
