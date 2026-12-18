@@ -43,11 +43,17 @@ Further experimental details, methodological descriptions and discussion are ava
     ├── HTE/
     │   ├── data/
     │   ├── metadata.csv
-    │   └── results/
+    │   └── preactivation/
+    │       ├── fitted_curves/
+    │       ├── plots/
+    │       └── kinetic_parameters_HTE.csv
     └── mesoscale/
         ├── data/
         ├── metadata.csv
-        └── results/
+        └── preactivation/
+            ├── fitted_curves/
+            ├── plots/
+            └── kinetic_parameters_meso.csv
 ```
 
 Precomputed analysis results are provided to facilitate inspection and reuse without requiring the complete computational workflow to be repeated.
