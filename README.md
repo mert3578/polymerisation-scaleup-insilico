@@ -277,8 +277,6 @@ Catalyst-free control measurements are used to account for ethylene dissolution 
 
 The script supports both HTE pressure-rate measurements and mesoscale mass-flow measurements.
 
-The kinetic modelling analysis is independent of the machine learning workflow. The fitted kinetic parameters are not required as input features for the machine learning models.
-
 ### 2.2. Input data
 
 The kinetic modelling script requires:
