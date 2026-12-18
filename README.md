@@ -363,8 +363,6 @@ Random seeds, cross-validation settings, hyperparameter search spaces and other 
 
 The machine learning models describe the investigated catalyst system and experimental regimes. The categorical scale descriptor encompasses reactor configuration and operating protocol as well as reactor size.
 
-The fitted models are not intended to establish universal reactor scaling laws or to provide validated predictions for previously unseen catalysts or reactor configurations without additional calibration.
-
 ## 4. Citation
 
 If using the data or code provided in this repository, please cite the associated publication:
