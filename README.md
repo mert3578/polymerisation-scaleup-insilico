@@ -375,9 +375,9 @@ C. G. Collins Rice, G. More O’Ferrall, J. Amegatse, F. Zaccaria, L. Rongo and 
 
 Article DOI: [article DOI]
 
-Archived repository DOI: [Zenodo version-specific DOI]
+Archived repository DOI: https://doi.org/10.5281/zenodo.25422825
 
-All repository versions: [Zenodo concept DOI]
+All repository versions: https://doi.org/10.5281/zenodo.25422494
 
 ## 5. Licences
 
