@@ -882,10 +882,15 @@ def summarise_scale_transfer_predictions(predictions: pd.DataFrame) -> Tuple[pd.
 
 
 def summarise_learning_curve(table: pd.DataFrame) -> pd.DataFrame:
-    """Collapse repeated learning-curve runs to mean and SD summaries."""
+    """Summarise learning curves across all folds at each training fraction."""
     if table.empty:
         return pd.DataFrame()
-    return table.groupby(["MesoscaleTrainingN", "Fraction", "Condition"], as_index=False).agg(
+
+    return table.groupby(
+        ["Fraction", "Condition"],
+        as_index=False,
+    ).agg(
+        MesoscaleTrainingN=("MesoscaleTrainingN", "mean"),
         Mean_NRMSE_SD=("Mean_NRMSE_SD", "mean"),
         SD_NRMSE=("Mean_NRMSE_SD", "std"),
         Mean_R2=("Mean_R2", "mean"),
