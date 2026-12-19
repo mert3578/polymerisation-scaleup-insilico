@@ -60,7 +60,7 @@ Precomputed analysis results are provided to facilitate inspection and reuse wit
 
 ## Installation and software requirements
 
-The analysis scripts are written in Python and principally depend on the following libraries:
+The analysis scripts are written in Python 3.14.3 and principally depend on the following libraries:
 
 - NumPy
 - Pandas
