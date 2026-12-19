@@ -383,6 +383,12 @@ All repository versions: [Zenodo concept DOI]
 
 The conditions governing reuse and redistribution of the code and experimental data are specified in the accompanying licence information.
 
+The Python analysis scripts in this repository are licensed under the MIT License.
+
+The experimental datasets, computational outputs, figures and accompanying documentation are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence, except where otherwise indicated.
+
+Users of these materials are requested to cite the associated research article and Zenodo repository record.
+
 ## 6. Contact
 
 Correspondence concerning the publication and associated experimental data should be addressed to:
